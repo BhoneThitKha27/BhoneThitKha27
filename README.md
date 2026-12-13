@@ -17,7 +17,7 @@
 
 <h1 align="center">
   Hi
-  <img src="assets/gifs/greetings/hi.gif" width="35" alt="Waving hand" />
+  <img src="assets/gifs/greetings/hi.gif" alt="Waving hand" />
   , I'm Bhone Thit Kha
   <img src="https://user-images.githubusercontent.com/74038190/216120974-24a76b31-7f39-41f1-a38f-b3c1377cc612.png" width="35" alt="Decorative image" />
 </h1>
