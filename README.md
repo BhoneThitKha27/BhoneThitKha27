@@ -187,8 +187,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://brandslogos.com/wp-content/uploads/images/solidworks-logo.png" width="28" height="28" alt="SOLIDWORKS" />
   <img src="https://img.shields.io/badge/SOLIDWORKS-67458A?style=flat-square&labelColor=1E1E2E" alt="SOLIDWORKS" />
-  <img src="https://img.shields.io/badge/3D_CAD_Design-555B91?style=flat-square&labelColor=1E1E2E" alt="3D CAD Design" />
-  <img src="https://img.shields.io/badge/VENDOR_QUALIFICATIONS-854F78?style=flat-square&labelColor=1E1E2E" alt="Vendor Qualifications" />
+  <img src="https://img.shields.io/badge/3D_CAD_Design-555B91?style=flat-square&labelColor=1E1E2E" alt="EXAM-BASED" />
 </summary>
 
 <br />
@@ -299,8 +298,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/cisco" height="24" alt="Cisco" />
   <img src="https://img.shields.io/badge/Cisco_Networking_Academy-67458A?style=flat-square&labelColor=1E1E2E" alt="Cisco Networking Academy" />
-  <img src="https://img.shields.io/badge/IT_FUNDAMENTALS-555B91?style=flat-square&labelColor=1E1E2E" alt="IT Fundamentals" />
-  <img src="https://img.shields.io/badge/TECHNICAL_COURSES-854F78?style=flat-square&labelColor=1E1E2E" alt="Technical Courses" />
+  <img src="https://img.shields.io/badge/IT_FUNDAMENTALS-555B91?style=flat-square&labelColor=1E1E2E" alt="COURSE COMPLETION" />
 </summary>
 
 <br />
@@ -333,8 +331,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://design-style-guide.freecodecamp.org/img/fcc_primary_small.svg" height="24" alt="freeCodeCamp" />
   <img src="https://img.shields.io/badge/freeCodeCamp-67458A?style=flat-square&labelColor=1E1E2E" alt="freeCodeCamp" />
-  <img src="https://img.shields.io/badge/PROGRAMMING_FUNDAMENTALS-555B91?style=flat-square&labelColor=1E1E2E" alt="Programming Fundamentals" />
-  <img src="https://img.shields.io/badge/PROJECT--BASED_COURSES-854F78?style=flat-square&labelColor=1E1E2E" alt="Project-Based Courses" />
+  <img src="https://img.shields.io/badge/PROGRAMMING_FUNDAMENTALS-555B91?style=flat-square&labelColor=1E1E2E" alt="COURSE COMPLETION" />
 </summary>
 
 <br />
