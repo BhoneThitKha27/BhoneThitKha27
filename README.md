@@ -164,6 +164,9 @@
 <p align="center">
   <img src="https://img.shields.io/badge/EDUCATION-313244?style=flat-square&labelColor=1e1e2e" alt="Education" />
 </p>
+<p align="center">
+  <sub>Click on a certificate to view it in Google Drive.</sub>
+</p>
 
 
 
