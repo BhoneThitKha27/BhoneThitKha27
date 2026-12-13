@@ -334,6 +334,9 @@
 
 
 
+
+
+
 <!-- FREECODECAMP CERTIFICATES -->
 
 <details>
@@ -348,6 +351,16 @@
 <br />
 
 
+<!-- WEB DEVELOPMENT -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/WEB_DEVELOPMENT-313244?style=flat-square&labelColor=1e1e2e" alt="Web Development" />
+</summary>
+
+<br />
 
 
 <!-- RESPONSIVE WEB DESIGN -->
@@ -362,7 +375,20 @@
   <sub>2 November 2026</sub>
 </p>
 
+</details>
 
+
+
+<!-- ENGLISH LANGUAGE -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/ENGLISH_LANGUAGE-313244?style=flat-square&labelColor=1e1e2e" alt="English Language" />
+</summary>
+
+<br />
 
 
 <!-- B1 ENGLISH FOR DEVELOPERS -->
@@ -394,6 +420,7 @@
 
 </details>
 
+</details>
 
 
 
