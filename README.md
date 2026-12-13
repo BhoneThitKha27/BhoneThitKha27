@@ -412,6 +412,27 @@
 
 
 ---
+<!-- ========================================= -->
+<!-- TRYHACKME STATS -->
+<!-- ========================================= -->
+
+<p align="left">
+  <img src="https://img.shields.io/badge/TRYHACKME-313244?style=flat-square&labelColor=1e1e2e&color=313244" alt="TryHackMe Stats" />
+</p>
+
+
+<!-- TRYHACKME PROFILE STATISTICS -->
+
+<p align="center">
+  <a href="https://tryhackme.com/p/bhonethitkha">
+    <img src="https://tryhackme-badges.s3.amazonaws.com/bhonethitkha.png" alt="TryHackMe Profile Badge" />
+  </a>
+</p>
+
+
+
+
+---
 
 <!-- ========================================= -->
 <!-- HACKERRANK STATS -->
@@ -421,7 +442,6 @@
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="35" alt="Trophy" />
   <img src="https://img.shields.io/badge/HACKERRANK_STATS-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
-
 
 
 
@@ -450,7 +470,6 @@
   <img src="https://img.shields.io/badge/always_learning-313244?style=flat-square&labelColor=1e1e2e" />
   <img src="https://img.shields.io/badge/always_exploring-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
-
 
 
 
