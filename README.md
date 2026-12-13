@@ -40,26 +40,25 @@
 
 <!-- PERSONAL BACKGROUND AND INTERESTS -->
 
+<!-- MECHANICAL ENGINEERING -->
 <p align="center">
-
-  <!-- MECHANICAL ENGINEERING -->
-  <img src="https://img.shields.io/badge/MECHANICAL_ENGINEERING-89b4fa?style=flat-square&labelColor=1e1e2e" alt="Mechanical Engineering" />
+  <img src="https://img.shields.io/badge/MECHANICAL_ENGINEERING-89b4fa?style=flat-square&labelColor=1e1e2e" alt="Mechaical Engineering" />
   <br>
   <sub>Polytechnic University of Mawlamyine</sub>
-
-  <br><br>
-
-  <!-- COMPUTER SCIENCE -->
+</p>
+  <br>
+<!-- COMPUTER SCIENCE -->
+<p align="center">
   <img src="https://img.shields.io/badge/COMPUTER_SCIENCE-cba6f7?style=flat-square&labelColor=1e1e2e" alt="Computer Science" />
   <br>
   <sub>University of the People</sub>
+</p>
+  <br>
 
-  <br><br>
-
+<p align="center">
   <sub>
     Exploring Ethical Hacking as a personal interest alongside my academic responsibilities.
   </sub>
-
 </p>
 
 
