@@ -74,9 +74,6 @@
   <img src="https://img.shields.io/badge/MY_GOAL-804d6b?style=flat-square&labelColor=1e1e2e" />
 </p>
 
-
-
-
 <!-- PERSONAL ASPIRATION -->
 
 <p align="center">
@@ -90,67 +87,6 @@
 
 
 
----
-
-<!-- ========================================= -->
-<!-- LEARNING JOURNEY -->
-<!-- ========================================= -->
-
-<!-- CURRENTLY LEARNING SECTION -->
-
-<p align="left">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="35" alt="Waving cat" />
-  <img src="https://img.shields.io/badge/CURRENTLY_LEARNING-286b64?style=flat-square&labelColor=1e1e2e" />
-</p>
-
-
-
-
-<!-- PROGRAMMING FUNDAMENTALS -->
-
-[![PROGRAMMING FUNDAMENTALS](https://img.shields.io/badge/PROGRAMMING_FUNDAMENTALS-6e4a8e?style=for-the-badge&labelColor=1e1e2e&logo=code&logoColor=cdd6f4)](https://www.freecodecamp.org/)
-
-
-
-
-<!-- AREAS OF INTEREST SECTION -->
-
-<p align="left">
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9e0/512.gif" width="35" alt="Brain" />
-  <img src="https://img.shields.io/badge/AREAS_OF_INTEREST-803f52?style=flat-square&labelColor=1e1e2e" />
-</p>
-
-
-
-
-<!-- ETHICAL HACKING AND PENETRATION TESTING -->
-
-[![ethical hacking](https://img.shields.io/badge/ethical_hacking-804d6b?style=for-the-badge&labelColor=1e1e2e)](https://www.hackthebox.com/)
-[![penetration testing](https://img.shields.io/badge/penetration_testing-803f52?style=for-the-badge&labelColor=1e1e2e)](https://www.kali.org/)
-
-
-
-
-<!-- LEARNING PLATFORMS SECTION -->
-
-<p align="left">
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4da/512.gif" width="35" alt="Books" />
-  <img src="https://img.shields.io/badge/LEARNING_PLATFORMS-345b78?style=flat-square&labelColor=1e1e2e" />
-</p>
-
-
-
-
-<!-- LEARNING PLATFORM LINKS -->
-
-[![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-6e4a8e?style=for-the-badge&labelColor=1e1e2e)](https://www.freecodecamp.org/)
-[![CS50](https://img.shields.io/badge/CS50-804652?style=for-the-badge&labelColor=1e1e2e)](https://cs50.harvard.edu/)
-[![cisco netacad](https://img.shields.io/badge/cisco_netacad-345b78?style=for-the-badge&labelColor=1e1e2e)](https://www.netacad.com/)
-[![tryhackme](https://img.shields.io/badge/tryhackme-805333?style=for-the-badge&labelColor=1e1e2e)](https://tryhackme.com/)
-[![hack the box](https://img.shields.io/badge/hack_the_box-3f694b?style=for-the-badge&labelColor=1e1e2e)](https://www.hackthebox.com/)
-
-
-
 
 ---
 
@@ -158,14 +94,12 @@
 <!-- TECHNICAL SKILLS & ENVIRONMENT -->
 <!-- ========================================= -->
 
-<!-- PROGRAMMING FUNDAMENTALS SECTION -->
+<!-- PROGRAMMING LANGUAGE FUNDAMENTALS SECTION -->
 
 <p align="left">
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" width="35" alt="Light bulb" />
-  <img src="https://img.shields.io/badge/PROGRAMMING_FUNDAMENTALS-6e4a8e?style=flat-square&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/PROGRAMMING_LANGUAGE_FUNDAMENTALS-6e4a8e?style=flat-square&labelColor=1e1e2e" />
 </p>
-
-
 
 
 <!-- PROGRAMMING LANGUAGES & TECHNOLOGIES -->
@@ -181,23 +115,19 @@
 
 
 
-
-<!-- MOST USED LANGUAGES SECTION -->
+<!-- MOST USED LANGUAGES IN REPOSITORIES SECTION -->
 
 <p align="center">
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="35" alt="Laptop" />
-  <img src="https://img.shields.io/badge/MOST_USED_LANGUAGES-6e4a8e?style=flat-square&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/MOST USED LANGUAGES IN REPOSITORIES-6e4a8e?style=flat-square&labelColor=1e1e2e" />
 </p>
 
 
-
-
-<!-- GITHUB LANGUAGE STATISTICS -->
+<!-- GITHUB MOST USED LANGUAGES IN REPOSITORIES STATISTICS -->
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=BhoneThitKha27&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=8&card_width=500" />
 </p>
-
 
 
 
