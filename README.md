@@ -209,9 +209,9 @@
 
 <!-- SOLIDWORKS ADDITIVE MANUFACTURING ASSOCIATE -->
 
-<p align="center">
-  <a href="https://drive.google.com/file/d/11ga5L4b4wwBavLwt0lhBNRsSsFcQT2YY/view?usp=drivesdk">
-    <img src="https://drive.google.com/uc?export=view&id=11ga5L4b4wwBavLwt0lhBNRsSsFcQT2YY" width="55%" alt="SOLIDWORKS Additive Manufacturing Associate certificate" />
+ <p align="center">
+  <a href="https://drive.google.com/file/d/11ga5L4b4wwBavLwt0lhBNRsSsFcQT2YY/view">
+    <img src="https://drive.google.com/thumbnail?id=11ga5L4b4wwBavLwt0lhBNRsSsFcQT2YY&sz=w600" width="55%" alt="SOLIDWORKS Additive Manufacturing Associate certificate" />
   </a>
   <br />
   <strong>SOLIDWORKS Additive Manufacturing Associate</strong>
@@ -397,8 +397,9 @@
 <!-- ENTREPRENEURSHIP - FROM IDEAS TO REALITY -->
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1u90lWkVXLbppUgmxQc8_JZbWPMtwliv/view">
-    <img src="https://drive.google.com/thumbnail?id=1u90lWkVXLbppUgmxQc8_JZbWPMtwliv&sz=w600" width="55%" alt="Entrepreneurship - from ideas to reality certificate" />
+<p align="center">
+  <a href="https://drive.google.com/file/d/1MUw1HU3owuZy-19PGTEYl9oExrsKQ9_y/view">
+    <img src="https://drive.google.com/thumbnail?id=1MUw1HU3owuZy-19PGTEYl9oExrsKQ9_y&sz=w600" width="55%" alt="Entrepreneurship - from ideas to reality certificate" />
   </a>
   <br />
   <strong>Entrepreneurship - from ideas to reality</strong>
