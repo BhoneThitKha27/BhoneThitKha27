@@ -4,7 +4,7 @@
 <!-- ========================================= -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:11111b,15:1e1e2e,35:313244,55:45475a,75:585b70,100:cba6f7&text=BHONE%20THIT%20KHA&fontColor=cdd6f4&fontSize=55&fontAlignY=38&desc=Still%20becoming%20the%20person%20I%20promised%20myself%20I%27d%20be.&descAlignY=60&descSize=14&descColor=cdd6f4&animation=twinkling" width="100%" alt="Bhone Thit Kha — Catppuccin Mocha" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:11111b,15:1e1e2e,35:313244,55:45475a,75:585b70,100:cba6f7&text=BHONE%20THIT%20KHA&fontColor=ffffff&fontSize=55&fontAlignY=38&desc=Still%20becoming%20the%20person%20I%20promised%20myself%20I%27d%20be.&descAlignY=60&descSize=14&descColor=ffffff&animation=twinkling" width="100%" alt="Bhone Thit Kha — Catppuccin Mocha" />
 </p>
 
 
@@ -34,7 +34,7 @@
 
 <p align="left">
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="35" alt="Robot" />
-  <img src="https://img.shields.io/badge/ABOUT_ME-6e4a8e?style=flat-square&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/ABOUT_ME-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
 
 
@@ -42,14 +42,14 @@
 
 <!-- MECHANICAL ENGINEERING -->
 <p align="center">
-  <img src="https://img.shields.io/badge/MECHANICAL_ENGINEERING-89b4fa?style=flat-square&labelColor=1e1e2e" alt="Mechaical Engineering" />
+  <img src="https://img.shields.io/badge/MECHANICAL_ENGINEERING-313244?style=flat-square&labelColor=1e1e2e" alt="Mechanical Engineering" />
   <br>
   <sub>Polytechnic University of Mawlamyine</sub>
 </p>
   <br>
 <!-- COMPUTER SCIENCE -->
 <p align="center">
-  <img src="https://img.shields.io/badge/COMPUTER_SCIENCE-cba6f7?style=flat-square&labelColor=1e1e2e" alt="Computer Science" />
+  <img src="https://img.shields.io/badge/COMPUTER_SCIENCE-313244?style=flat-square&labelColor=1e1e2e" alt="Computer Science" />
   <br>
   <sub>University of the People</sub>
 </p>
@@ -71,13 +71,13 @@
 
 <p align="left">
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="35" alt="Rocket" />
-  <img src="https://img.shields.io/badge/MY_GOAL-804d6b?style=flat-square&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/MY_GOAL-45475a?style=flat-square&labelColor=1e1e2e" />
 </p>
 
 <!-- PERSONAL ASPIRATION -->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Become_a_Skilled_Ethical_Hacker-804d6b?style=flat-square&labelColor=1e1e2e" alt="Become a Skilled Ethical Hacker" />
+  <img src="https://img.shields.io/badge/Become_a_Skilled_Ethical_Hacker-45475a?style=flat-square&labelColor=1e1e2e" alt="Become a Skilled Ethical Hacker" />
   <br><br>
   <sub>
     Learning at my own pace, practicing when time allows, and always staying curious.
@@ -98,7 +98,7 @@
 
 <p align="left">
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" width="35" alt="Light bulb" />
-  <img src="https://img.shields.io/badge/PROGRAMMING_LANGUAGE_FUNDAMENTALS-6e4a8e?style=flat-square&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/PROGRAMMING_LANGUAGE_FUNDAMENTALS-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
 
 
@@ -119,11 +119,11 @@
 
 <p align="center">
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="35" alt="Laptop" />
-  <img src="https://img.shields.io/badge/MOST USED LANGUAGES IN REPOSITORIES-6e4a8e?style=flat-square&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/MOST_USED_LANGUAGES_IN_REPOSITORIES-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
 
 
-<!-- GITHUB MOST USED LANGUAGES IN REPOSITORIES STATISTICS -->
+<!-- GITHUB REPOSITORY LANGUAGE STATISTICS -->
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=BhoneThitKha27&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=8&card_width=500" />
@@ -135,7 +135,7 @@
 
 <p align="left">
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f427/512.gif" width="35" alt="Penguin" />
-  <img src="https://img.shields.io/badge/OPERATING_SYSTEMS-286b64?style=flat-square&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/OPERATING_SYSTEMS-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
 
 
@@ -159,7 +159,7 @@
 <!-- ========================================= -->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/EDUCATION-6e4a8e?style=flat-square&labelColor=1e1e2e" alt="Education" />
+  <img src="https://img.shields.io/badge/EDUCATION-313244?style=flat-square&labelColor=1e1e2e" alt="Education" />
 </p>
 
 
@@ -173,7 +173,7 @@
 
 <p align="left">
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f393/512.gif" width="30" alt="Graduation cap" />
-  <img src="https://img.shields.io/badge/CERTIFICATES AND STATEMENTS-6e4a8e?style=flat-square&labelColor=1e1e2e" alt="CERTIFICATES" />
+  <img src="https://img.shields.io/badge/CERTIFICATES_AND_STATEMENTS-313244?style=flat-square&labelColor=1e1e2e" alt="Certificates and Statements" />
 </p>
 
 
@@ -186,8 +186,8 @@
 <summary>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://brandslogos.com/wp-content/uploads/images/solidworks-logo.png" width="28" height="28" alt="SOLIDWORKS" />
-  <img src="https://img.shields.io/badge/SOLIDWORKS-67458A?style=flat-square&labelColor=1E1E2E" alt="SOLIDWORKS" />
-  <img src="https://img.shields.io/badge/EXAM-BASED-555B91?style=flat-square&labelColor=1E1E2E" alt="EXAM-BASED" />
+  <img src="https://img.shields.io/badge/SOLIDWORKS-45475a?style=flat-square&labelColor=1e1e2e" alt="SOLIDWORKS" />
+  <img src="https://img.shields.io/badge/EXAM_BASED-313244?style=flat-square&labelColor=1e1e2e" alt="Exam-Based" />
 </summary>
 
 <br />
@@ -297,8 +297,8 @@
 <summary>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/cisco" height="24" alt="Cisco" />
-  <img src="https://img.shields.io/badge/Cisco_Networking_Academy-67458A?style=flat-square&labelColor=1E1E2E" alt="Cisco Networking Academy" />
-  <img src="https://img.shields.io/badge/COURSE-COMPLETION-555B91?style=flat-square&labelColor=1E1E2E" alt="COURSE COMPLETION" />
+  <img src="https://img.shields.io/badge/CISCO_NETWORKING_ACADEMY-45475a?style=flat-square&labelColor=1e1e2e" alt="Cisco Networking Academy" />
+  <img src="https://img.shields.io/badge/COURSE_COMPLETION-313244?style=flat-square&labelColor=1e1e2e" alt="Course Completion" />
 </summary>
 
 <br />
@@ -330,8 +330,8 @@
 <summary>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://design-style-guide.freecodecamp.org/img/fcc_primary_small.svg" height="24" alt="freeCodeCamp" />
-  <img src="https://img.shields.io/badge/freeCodeCamp-67458A?style=flat-square&labelColor=1E1E2E" alt="freeCodeCamp" />
-  <img src="https://img.shields.io/badge/COURSE-COMPLETION-555B91?style=flat-square&labelColor=1E1E2E" alt="COURSE COMPLETION" />
+  <img src="https://img.shields.io/badge/FREECODECAMP-45475a?style=flat-square&labelColor=1e1e2e" alt="freeCodeCamp" />
+  <img src="https://img.shields.io/badge/COURSE_COMPLETION-313244?style=flat-square&labelColor=1e1e2e" alt="Course Completion" />
 </summary>
 
 <br />
@@ -394,9 +394,9 @@
 
 <!-- LEETCODE STATS SECTION -->
 
-<p  ="left">
+<p align="left">
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3af/512.gif" width="35" alt="Target" />
-  <img src="https://img.shields.io/badge/LEETCODE_STATS-6e4a8e?style=flat-square&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/LEETCODE_STATS-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
 
 
@@ -419,7 +419,7 @@
 
 <p align="left">
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="35" alt="Trophy" />
-  <img src="https://img.shields.io/badge/HACKERRANK_STATS-6e4a8e?style=flat-square&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/HACKERRANK_STATS-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
 
 
@@ -447,8 +447,8 @@
 <!-- PERSONAL TAGLINES -->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/always_learning-1e1e2e?style=flat-square&labelColor=1e1e2e&color=6e4a8e" />
-  <img src="https://img.shields.io/badge/always_exploring-1e1e2e?style=flat-square&labelColor=1e1e2e&color=286b64" />
+  <img src="https://img.shields.io/badge/always_learning-313244?style=flat-square&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/always_exploring-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
 
 
@@ -457,5 +457,5 @@
 <!-- FINAL TYPING ANIMATION -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=CBA6F7&center=true&vCenter=true&width=600&height=80&lines=Think+Deeply.;Question+Everything.;Understand+Before+Building." alt="Personal philosophy" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=600&height=80&lines=Think+Deeply.;Question+Everything.;Understand+Before+Building." alt="Personal philosophy" />
 </p>
