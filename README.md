@@ -211,7 +211,7 @@
 
 <p align="center">
   <a href="https://drive.google.com/file/d/11ga5L4b4wwBavLwt0lhBNRsSsFcQT2YY/view?usp=drivesdk">
-    <img src="https://drive.google.com/file/d/11ga5L4b4wwBavLwt0lhBNRsSsFcQT2YY/view?usp=drivesdk" width="55%" alt="SOLIDWORKS Additive Manufacturing Associate certificate" />
+    <img src="https://drive.google.com/uc?export=view&id=11ga5L4b4wwBavLwt0lhBNRsSsFcQT2YY" width="55%" alt="SOLIDWORKS Additive Manufacturing Associate certificate" />
   </a>
   <br />
   <strong>SOLIDWORKS Additive Manufacturing Associate</strong>
