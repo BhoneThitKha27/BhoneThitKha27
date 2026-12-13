@@ -324,6 +324,138 @@
 
 
 
+<!-- THE OPEN UNIVERSITY CERTIFICATES -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Open_University_logo.png" height="24" alt="The Open University" />
+  <img src="https://img.shields.io/badge/THE_OPEN_UNIVERSITY-45475a?style=flat-square&labelColor=1e1e2e" alt="The Open University" />
+  <img src="https://img.shields.io/badge/COURSE_COMPLETION-313244?style=flat-square&labelColor=1e1e2e" alt="Course Completion" />
+  <img src="https://img.shields.io/badge/UNIVERSITY_COURSE-313244?style=flat-square&labelColor=1e1e2e" alt="University Course" />
+  <img src="https://img.shields.io/badge/CPD_STANDARDS_OFFICE_ACCREDITED-313244?style=flat-square&labelColor=1e1e2e" alt="CPD Standards Office Accredited" />
+</summary>
+
+<br />
+
+
+<!-- DIGITAL & COMPUTING -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/DIGITAL_&_COMPUTING-313244?style=flat-square&labelColor=1e1e2e" alt="Digital & Computing" />
+</summary>
+
+<br />
+
+
+<!-- INTRODUCTION TO CYBER SECURITY: STAY SAFE ONLINE -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1i8yXPV456-MYhHKmTQmM80XIYrXeADpG/view">
+    <img src="https://drive.google.com/thumbnail?id=1i8yXPV456-MYhHKmTQmM80XIYrXeADpG&sz=w600" width="55%" alt="Introduction to cyber security: stay safe online certificate" />
+  </a>
+  <br />
+  <strong>Introduction to cyber security: stay safe online</strong>
+  <br />
+  <sub>12 December 2026</sub>
+</p>
+
+</details>
+
+
+
+
+<!-- MONEY & BUSINESS -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/MONEY_&_BUSINESS-313244?style=flat-square&labelColor=1e1e2e" alt="Money & Business" />
+</summary>
+
+<br />
+
+
+<!-- DIVERSITY AND INCLUSION IN THE WORKPLACE -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1MUw1HU3owuZy-19PGTEYl9oExrsKQ9_y/view">
+    <img src="https://drive.google.com/thumbnail?id=1MUw1HU3owuZy-19PGTEYl9oExrsKQ9_y&sz=w600" width="55%" alt="Diversity and inclusion in the workplace certificate" />
+  </a>
+  <br />
+  <strong>Diversity and inclusion in the workplace</strong>
+  <br />
+  <sub>13 December 2026</sub>
+</p>
+
+
+<!-- ENTREPRENEURSHIP - FROM IDEAS TO REALITY -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1u90lWkVXLbppUgmxQc8_JZbWPMtwliv/view">
+    <img src="https://drive.google.com/thumbnail?id=1u90lWkVXLbppUgmxQc8_JZbWPMtwliv&sz=w600" width="55%" alt="Entrepreneurship - from ideas to reality certificate" />
+  </a>
+  <br />
+  <strong>Entrepreneurship - from ideas to reality</strong>
+  <br />
+  <sub>30 November 2026</sub>
+</p>
+
+
+<!-- WORKING IN TEAMS -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1gSTlMck1t_AMJigQuwNN0ovGGnkjQOMv/view">
+    <img src="https://drive.google.com/thumbnail?id=1gSTlMck1t_AMJigQuwNN0ovGGnkjQOMv&sz=w600" width="55%" alt="Working in teams certificate" />
+  </a>
+  <br />
+  <strong>Working in teams</strong>
+  <br />
+  <sub>29 November 2026</sub>
+</p>
+
+</details>
+
+
+
+
+<!-- LANGUAGES -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/LANGUAGES-313244?style=flat-square&labelColor=1e1e2e" alt="Languages" />
+</summary>
+
+<br />
+
+
+<!-- HOW TO LEARN A LANGUAGE -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1o3_AVTYH-qeRK0zl1XpitcbXSjYBZcZ0/view">
+    <img src="https://drive.google.com/thumbnail?id=1o3_AVTYH-qeRK0zl1XpitcbXSjYBZcZ0&sz=w600" width="55%" alt="How to learn a language certificate" />
+  </a>
+  <br />
+  <strong>How to learn a language</strong>
+  <br />
+  <sub>03 December 2026</sub>
+</p>
+
+</details>
+
+</details>
+
+
+
+
+
 <!-- CISCO NETWORKING ACADEMY CERTIFICATES -->
 
 <details>
