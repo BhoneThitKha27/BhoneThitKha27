@@ -140,7 +140,6 @@
 
 
 
-
 <!-- OPERATING SYSTEMS USED -->
 
 <p align="left">
@@ -152,15 +151,19 @@
 
 
 
+
 ---
 
 <!-- ========================================= -->
 <!-- CERTIFICATIONS -->
 <!-- ========================================= -->
 
+
+
+
 <!-- CERTIFICATIONS SECTION HEADER -->
 
-<p align="center">
+<p align="left">
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f393/512.gif" width="30" alt="Graduation cap" />
   <img src="https://img.shields.io/badge/CERTIFICATES-6e4a8e?style=flat-square&labelColor=1e1e2e" alt="CERTIFICATES" />
 </p>
