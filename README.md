@@ -210,7 +210,7 @@
 <!-- SOLIDWORKS ADDITIVE MANUFACTURING ASSOCIATE -->
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/11ga5L4b4wwBavLwt0lhBNRsSsFcQT2YY/view">
+  <a href="assets/certificates_&_statements/solidworks/manufacturing_&_sustainability/SOLIDWORKS Additive Manufacturing Associate certificate.pdf">
     <img src="assets/certificates_&_statements/solidworks/manufacturing_&_sustainability/SOLIDWORKS Additive Manufacturing Associate certificate.pdf" width="55%" alt="SOLIDWORKS Additive Manufacturing Associate certificate" />
   </a>
   <br />
