@@ -1,7 +1,7 @@
 
-<!-- ========================================= -->
+<!-- ================================================== -->
 <!-- HEADER -->
-<!-- ========================================= -->
+<!-- ================================================== -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:11111b,15:1e1e2e,35:313244,55:45475a,75:585b70,100:cba6f7&text=BHONE%20THIT%20KHA&fontColor=ffffff&fontSize=55&fontAlignY=38&desc=Still%20becoming%20the%20person%20I%20promised%20myself%20I%27d%20be.&descAlignY=60&descSize=14&descColor=ffffff&animation=twinkling" width="100%" alt="Bhone Thit Kha — Catppuccin Mocha" />
@@ -11,9 +11,9 @@
 
 
 
-<!-- ========================================= -->
+<!-- ================================================== -->
 <!-- INTRODUCTION -->
-<!-- ========================================= -->
+<!-- ================================================== -->
 
 <h1 align="center">
   Hi
@@ -26,9 +26,9 @@
 
 
 
-<!-- ========================================= -->
+<!-- ================================================== -->
 <!-- ABOUT ME -->
-<!-- ========================================= -->
+<!-- ================================================== -->
 
 <!-- ABOUT ME SECTION HEADER -->
 
@@ -41,19 +41,24 @@
 <!-- PERSONAL BACKGROUND AND INTERESTS -->
 
 <!-- MECHANICAL ENGINEERING -->
+
 <p align="center">
   <img src="https://img.shields.io/badge/MECHANICAL_ENGINEERING-313244?style=flat-square&labelColor=1e1e2e" alt="Mechanical Engineering" />
   <br>
   <sub>Polytechnic University of Mawlamyine</sub>
 </p>
-  <br>
+
+<br>
+
 <!-- COMPUTER SCIENCE -->
+
 <p align="center">
   <img src="https://img.shields.io/badge/COMPUTER_SCIENCE-313244?style=flat-square&labelColor=1e1e2e" alt="Computer Science" />
   <br>
   <sub>University of the People</sub>
 </p>
-  <br>
+
+<br>
 
 <p align="center">
   <sub>
@@ -65,14 +70,15 @@
 
 
 
-<!-- ========================================= -->
+<!-- ================================================== -->
 <!-- PERSONAL GOAL -->
-<!-- ========================================= -->
+<!-- ================================================== -->
 
 <p align="left">
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="35" alt="Rocket" />
   <img src="https://img.shields.io/badge/MY_GOAL-45475a?style=flat-square&labelColor=1e1e2e" />
 </p>
+
 
 <!-- PERSONAL ASPIRATION -->
 
@@ -90,9 +96,9 @@
 
 ---
 
-<!-- ========================================= -->
+<!-- ================================================== -->
 <!-- TECHNICAL SKILLS & ENVIRONMENT -->
-<!-- ========================================= -->
+<!-- ================================================== -->
 
 <!-- PROGRAMMING LANGUAGE FUNDAMENTALS SECTION -->
 
@@ -114,7 +120,6 @@
 </p>
 
 
-
 <!-- MOST USED LANGUAGES IN REPOSITORIES SECTION -->
 
 <p align="center">
@@ -130,14 +135,12 @@
 </p>
 
 
-
 <!-- OPERATING SYSTEMS SECTION -->
 
 <p align="left">
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f427/512.gif" width="35" alt="Penguin" />
   <img src="https://img.shields.io/badge/OPERATING_SYSTEMS-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
-
 
 
 <!-- OPERATING SYSTEMS USED -->
@@ -154,9 +157,9 @@
 
 ---
 
-<!-- ========================================= -->
+<!-- ================================================== -->
 <!-- EDUCATION -->
-<!-- ========================================= -->
+<!-- ================================================== -->
 
 <p align="center">
   <img src="https://img.shields.io/badge/EDUCATION-313244?style=flat-square&labelColor=1e1e2e" alt="Education" />
@@ -164,10 +167,11 @@
 
 
 
-  
-<!-- ========================================= -->
+
+
+<!-- ================================================== -->
 <!-- CERTIFICATIONS -->
-<!-- ========================================= -->
+<!-- ================================================== -->
 
 <!-- CERTIFICATIONS SECTION HEADER -->
 
@@ -177,13 +181,10 @@
 </p>
 
 
-
-
-
 <!-- SOLIDWORKS CERTIFICATES -->
 
 <details>
-  
+
 <summary>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://brandslogos.com/wp-content/uploads/images/solidworks-logo.png" width="28" height="28" alt="SOLIDWORKS" />
@@ -318,8 +319,6 @@
 </details>
 
 </details>
- 
-  
 
 
 
@@ -328,7 +327,7 @@
 <!-- CISCO NETWORKING ACADEMY CERTIFICATES -->
 
 <details>
-  
+
 <summary>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/cisco" height="24" alt="Cisco" />
@@ -351,7 +350,6 @@
 <br />
 
 
-
 <!-- INTRODUCTION TO CYBERSECURITY -->
 
 <p align="center">
@@ -372,11 +370,10 @@
 
 
 
-
 <!-- FREECODECAMP CERTIFICATES -->
 
 <details>
-  
+
 <summary>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://design-style-guide.freecodecamp.org/img/fcc_primary_small.svg" height="24" alt="freeCodeCamp" />
@@ -414,7 +411,6 @@
 </details>
 
 
-
 <!-- ENGLISH LANGUAGE -->
 
 <details>
@@ -440,8 +436,6 @@
 </p>
 
 
-
-
 <!-- A2 ENGLISH FOR DEVELOPERS -->
 
 <p align="center">
@@ -460,11 +454,13 @@
 
 
 
+
+
 ---
 
-<!-- ========================================= -->
+<!-- ================================================== -->
 <!-- CODING PROGRESS & STATISTICS -->
-<!-- ========================================= -->
+<!-- ================================================== -->
 
 <!-- LEETCODE STATS SECTION -->
 
@@ -472,8 +468,6 @@
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3af/512.gif" width="35" alt="Target" />
   <img src="https://img.shields.io/badge/LEETCODE_STATS-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
-
-
 
 
 <!-- LEETCODE ACTIVITY & HEATMAP -->
@@ -485,11 +479,12 @@
 
 
 
+
 ---
 
-<!-- ========================================= -->
+<!-- ================================================== -->
 <!-- TRYHACKME STATS -->
-<!-- ========================================= -->
+<!-- ================================================== -->
 
 <p align="left">
   <img src="https://img.shields.io/badge/TRYHACKME_STATS-313244?style=flat-square&labelColor=1e1e2e&color=313244" alt="TryHackMe" />
@@ -502,22 +497,22 @@
   <a href="https://tryhackme.com/p/bhonethitkha">
     <img src="https://img.shields.io/badge/Visit_My_TryHackMe_Profile-313244?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=1e1e2e&color=313244" alt="TryHackMe Profile" />
   </a>
-</p> 
+</p>
+
 
 
 
 
 ---
 
-<!-- ========================================= -->
+<!-- ================================================== -->
 <!-- HACKERRANK STATS -->
-<!-- ========================================= -->
+<!-- ================================================== -->
 
 <p align="left">
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/512.gif" width="35" alt="Trophy" />
   <img src="https://img.shields.io/badge/HACKERRANK_STATS-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
-
 
 
 <!-- HACKERRANK PROFILE STATISTICS -->
@@ -533,11 +528,12 @@
 
 
 
+
 ---
 
-<!-- ========================================= -->
+<!-- ================================================== -->
 <!-- FOOTER -->
-<!-- ========================================= -->
+<!-- ================================================== -->
 
 <!-- PERSONAL TAGLINES -->
 
@@ -547,9 +543,8 @@
 </p>
 
 
-
 <!-- FINAL TYPING ANIMATION -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=600&height=80&lines=Think+Deeply.;Question+Everything.;Understand+Before+Building." alt="Personal philosophy" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=A6E3A1&center=true&vCenter=true&width=600&height=80&lines=Think+Deeply.;Question+Everything.;Understand+Before+Building." alt="Personal philosophy" />
 </p>
