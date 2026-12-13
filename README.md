@@ -418,7 +418,7 @@
 <!-- ========================================= -->
 
 <p align="left">
-  <img src="https://img.shields.io/badge/TRYHACKME-313244?style=flat-square&labelColor=1e1e2e&color=313244" alt="TryHackMe" />
+  <img src="https://img.shields.io/badge/TRYHACKME_STATS-313244?style=flat-square&labelColor=1e1e2e&color=313244" alt="TryHackMe" />
 </p>
 
 
