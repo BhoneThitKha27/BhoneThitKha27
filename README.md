@@ -179,6 +179,7 @@
 
 
 
+
 <!-- SOLIDWORKS CERTIFICATES -->
 
 <details>
@@ -193,6 +194,16 @@
 <br />
 
 
+<!-- MANUFACTURING & SUSTAINABILITY -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/MANUFACTURING_&_SUSTAINABILITY-313244?style=flat-square&labelColor=1e1e2e" alt="Manufacturing and Sustainability" />
+</summary>
+
+<br />
 
 
 <!-- SOLIDWORKS ADDITIVE MANUFACTURING ASSOCIATE -->
@@ -208,9 +219,6 @@
 </p>
 
 
-
-
-
 <!-- SOLIDWORKS SUSTAINABILITY ASSOCIATE -->
 
 <p align="center">
@@ -223,7 +231,21 @@
   <sub>16 November 2026</sub>
 </p>
 
+</details>
 
+
+
+
+<!-- 3DEXPERIENCE DESIGN -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/3DEXPERIENCE_DESIGN-313244?style=flat-square&labelColor=1e1e2e" alt="3DEXPERIENCE Design" />
+</summary>
+
+<br />
 
 
 <!-- SOLIDWORKS xMOLD ASSOCIATE -->
@@ -239,8 +261,6 @@
 </p>
 
 
-
-
 <!-- SOLIDWORKS xSHAPE ASSOCIATE -->
 
 <p align="center">
@@ -252,8 +272,6 @@
   <br />
   <sub>24 November 2026</sub>
 </p>
-
-
 
 
 <!-- SOLIDWORKS xDESIGN ASSOCIATE -->
@@ -268,7 +286,21 @@
   <sub>24 November 2026</sub>
 </p>
 
+</details>
 
+
+
+
+<!-- ELECTRICAL DESIGN -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/ELECTRICAL_DESIGN-313244?style=flat-square&labelColor=1e1e2e" alt="Electrical Design" />
+</summary>
+
+<br />
 
 
 <!-- SOLIDWORKS ELECTRICAL DESIGN ASSOCIATE -->
@@ -284,6 +316,10 @@
 </p>
 
 </details>
+
+</details>
+ 
+  
 
 
 
