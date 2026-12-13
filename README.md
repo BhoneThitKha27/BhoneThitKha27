@@ -283,7 +283,6 @@
   <sub>24 November 2026</sub>
 </p>
 
-
 </details>
 
 
@@ -304,6 +303,17 @@
 <br />
 
 
+<!-- CYBERSECURITY -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/CYBERSECURITY-313244?style=flat-square&labelColor=1e1e2e" alt="Cybersecurity" />
+</summary>
+
+<br />
+
 
 
 <!-- INTRODUCTION TO CYBERSECURITY -->
@@ -320,6 +330,7 @@
 
 </details>
 
+</details>
 
 
 
