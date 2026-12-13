@@ -412,22 +412,23 @@
 
 
 ---
+
 <!-- ========================================= -->
 <!-- TRYHACKME STATS -->
 <!-- ========================================= -->
 
 <p align="left">
-  <img src="https://img.shields.io/badge/TRYHACKME-313244?style=flat-square&labelColor=1e1e2e&color=313244" alt="TryHackMe Stats" />
+  <img src="https://img.shields.io/badge/TRYHACKME-313244?style=flat-square&labelColor=1e1e2e&color=313244" alt="TryHackMe" />
 </p>
 
 
-<!-- TRYHACKME PROFILE STATISTICS -->
+<!-- TRYHACKME PROFILE -->
 
 <p align="center">
   <a href="https://tryhackme.com/p/bhonethitkha">
-    <img src="https://tryhackme-badges.s3.amazonaws.com/bhonethitkha.png" alt="TryHackMe Profile Badge" />
+    <img src="https://img.shields.io/badge/Visit_My_TryHackMe_Profile-313244?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=1e1e2e&color=313244" alt="TryHackMe Profile" />
   </a>
-</p>
+</p> 
 
 
 
