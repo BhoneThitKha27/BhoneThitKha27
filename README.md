@@ -187,7 +187,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://brandslogos.com/wp-content/uploads/images/solidworks-logo.png" width="28" height="28" alt="SOLIDWORKS" />
   <img src="https://img.shields.io/badge/SOLIDWORKS-67458A?style=flat-square&labelColor=1E1E2E" alt="SOLIDWORKS" />
-  <img src="https://img.shields.io/badge/3D_CAD_Design-555B91?style=flat-square&labelColor=1E1E2E" alt="EXAM-BASED" />
+  <img src="https://img.shields.io/badge/EXAM-BASED-555B91?style=flat-square&labelColor=1E1E2E" alt="EXAM-BASED" />
 </summary>
 
 <br />
@@ -298,7 +298,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/cisco" height="24" alt="Cisco" />
   <img src="https://img.shields.io/badge/Cisco_Networking_Academy-67458A?style=flat-square&labelColor=1E1E2E" alt="Cisco Networking Academy" />
-  <img src="https://img.shields.io/badge/IT_FUNDAMENTALS-555B91?style=flat-square&labelColor=1E1E2E" alt="COURSE COMPLETION" />
+  <img src="https://img.shields.io/badge/COURSE-COMPLETION-555B91?style=flat-square&labelColor=1E1E2E" alt="COURSE COMPLETION" />
 </summary>
 
 <br />
@@ -331,7 +331,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://design-style-guide.freecodecamp.org/img/fcc_primary_small.svg" height="24" alt="freeCodeCamp" />
   <img src="https://img.shields.io/badge/freeCodeCamp-67458A?style=flat-square&labelColor=1E1E2E" alt="freeCodeCamp" />
-  <img src="https://img.shields.io/badge/PROGRAMMING_FUNDAMENTALS-555B91?style=flat-square&labelColor=1E1E2E" alt="COURSE COMPLETION" />
+  <img src="https://img.shields.io/badge/COURSE-COMPLETION-555B91?style=flat-square&labelColor=1E1E2E" alt="COURSE COMPLETION" />
 </summary>
 
 <br />
