@@ -18,32 +18,13 @@
 <h1 align="center">
   Hi
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="35" alt="Waving hand" />
-  , I'm NAMELESS
+  , I'm Bhone Thit Kha
   <img src="https://user-images.githubusercontent.com/74038190/216120974-24a76b31-7f39-41f1-a38f-b3c1377cc612.png" width="35" alt="Decorative image" />
 </h1>
 
 
 
 
-<!-- ========================================= -->
-<!-- EDUCATION -->
-<!-- ========================================= -->
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/a9426dd0-f589-48fd-84dc-85aaa6da41f7" width="32" alt="Mechanical Engineering" />
-  <br>
-  <img src="https://img.shields.io/badge/Mechanical_Engineering-345b78?style=flat-square&labelColor=1e1e2e" alt="Field of Study" />
-  <img src="https://img.shields.io/badge/5th_Year_Student-6e4a8e?style=flat-square&labelColor=1e1e2e" alt="Current Academic Year" />
-  <br>
-  <img src="https://img.shields.io/badge/Polytechnic_University_of_Mawlamyine-45475a?style=flat-square&labelColor=1e1e2e" alt="University" />
-  <br>
-  <sub>Undergraduate Studies · In Progress</sub>
-</p>
-
-
-
-
----
 
 <!-- ========================================= -->
 <!-- ABOUT ME -->
@@ -57,19 +38,30 @@
 </p>
 
 
-
-
 <!-- PERSONAL BACKGROUND AND INTERESTS -->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Fifth--Year_Mechanical_Engineering_Student-345b78?style=flat-square&labelColor=1e1e2e" alt="Fifth-Year Mechanical Engineering Student" />
+
+  <!-- MECHANICAL ENGINEERING -->
+  <img src="https://img.shields.io/badge/MECHANICAL_ENGINEERING-89b4fa?style=flat-square&labelColor=1e1e2e" alt="Mechanical Engineering" />
   <br>
-  <img src="https://img.shields.io/badge/Interested_in_Technology_and_Ethical_Hacking-6e4a8e?style=flat-square&labelColor=1e1e2e" alt="Interested in Technology and Ethical Hacking" />
+  <sub>Polytechnic University of Mawlamyine</sub>
+
   <br><br>
+
+  <!-- COMPUTER SCIENCE -->
+  <img src="https://img.shields.io/badge/COMPUTER_SCIENCE-cba6f7?style=flat-square&labelColor=1e1e2e" alt="Computer Science" />
+  <br>
+  <sub>University of the People</sub>
+
+  <br><br>
+
   <sub>
-    Exploring Ethical Hacking as a personal interest alongside my Mechanical Engineering studies.
+    Exploring Ethical Hacking as a personal interest alongside my academic responsibilities.
   </sub>
+
 </p>
+
 
 
 
