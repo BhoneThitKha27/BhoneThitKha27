@@ -53,7 +53,7 @@
 <!-- COMPUTER SCIENCE -->
 
 <p align="center">
-  <img src="assets/gifs/cat/cat_smashing_keyboard.gif" width="70" aspect-ratio:1 alt="cat smashing keyboard gif" />
+  <img src="assets/gifs/cat/cat_smashing_keyboard.gif" width="50" aspect-ratio:1 alt="cat smashing keyboard gif" />
   <img src="https://img.shields.io/badge/COMPUTER_SCIENCE-313244?style=flat-square&labelColor=1e1e2e" alt="Computer Science" />
   <br>
   <sub>University of the People</sub>
