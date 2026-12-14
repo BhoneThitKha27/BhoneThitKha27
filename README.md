@@ -124,7 +124,7 @@
 <!-- MOST USED LANGUAGES IN REPOSITORIES SECTION -->
 
 <p align="center">
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="35" alt="Laptop" />
+  <img src="assets/gifs/monkey/monkey_computer_smashing.webp" width="50" alt="monkey computer smashing" />
   <img src="https://img.shields.io/badge/MOST_USED_LANGUAGES_IN_REPOSITORIES-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
 
