@@ -17,9 +17,9 @@
 
 <h1 align="center">
   Hi
-  <img src="assets/gifs/greetings/hi.gif" width="100" alt="Waving hand" />
+  <img src="assets/gifs/greetings/hi.gif" width="70" alt="Waving hand" />
   , I'm Bhone Thit Kha
-  <img src="assets/gifs/food_&_drinks/coffee.gif" width="100" alt="coffee gif" />
+  <img src="assets/gifs/food_&_drinks/coffee.gif" width="70" alt="coffee gif" />
 </h1>
 
 
@@ -42,7 +42,7 @@
 <!-- MECHANICAL ENGINEERING -->
 
 <p align="center">
-  <img src="assets/gifs/mechanical/cylinder.gif" width="100" alt="cylinder gif" />
+  <img src="assets/gifs/mechanical/cylinder.gif" width="70" alt="cylinder gif" />
   <img src="https://img.shields.io/badge/MECHANICAL_ENGINEERING-313244?style=flat-square&labelColor=1e1e2e" alt="Mechanical Engineering" />
   <br>
   <sub>Polytechnic University of Mawlamyine</sub>
@@ -53,6 +53,7 @@
 <!-- COMPUTER SCIENCE -->
 
 <p align="center">
+  <img src="assets/gifs/cat/cat_smashing_keyboard.gif" width="70" alt="cat smashing keyboard gif" />
   <img src="https://img.shields.io/badge/COMPUTER_SCIENCE-313244?style=flat-square&labelColor=1e1e2e" alt="Computer Science" />
   <br>
   <sub>University of the People</sub>
