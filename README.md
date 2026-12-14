@@ -17,9 +17,9 @@
 
 <h1 align="center">
   Hi
-  <img src="assets/gifs/greetings/hi.gif" width="70" alt="Waving hand" />
+  <img src="assets/gifs/greetings/hi.gif" width="70" aspect-ratio:1 alt="Waving hand" />
   , I'm Bhone Thit Kha
-  <img src="assets/gifs/food_&_drinks/coffee.gif" width="70" alt="coffee gif" />
+  <img src="assets/gifs/food_&_drinks/coffee.gif" width="70" aspect-ratio:1 alt="coffee gif" />
 </h1>
 
 
@@ -32,7 +32,7 @@
 <!-- ABOUT ME SECTION HEADER -->
 
 <p align="left">
-  <img src="assets/gifs/cartoon/spongebob_squarepants_rainbow.gif" width="50" alt="spongebob squarepants rainbow" />
+  <img src="assets/gifs/cartoon/spongebob_squarepants_rainbow.gif" width="50" aspect-ratio:1 alt="spongebob squarepants rainbow" />
   <img src="https://img.shields.io/badge/ABOUT_ME-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
 
@@ -42,7 +42,7 @@
 <!-- MECHANICAL ENGINEERING -->
 
 <p align="center">
-  <img src="assets/gifs/mechanical/cylinder.gif" width="70" alt="cylinder gif" />
+  <img src="assets/gifs/mechanical/cylinder.gif" width="70" aspect-ratio:1 alt="cylinder gif" />
   <img src="https://img.shields.io/badge/MECHANICAL_ENGINEERING-313244?style=flat-square&labelColor=1e1e2e" alt="Mechanical Engineering" />
   <br>
   <sub>Polytechnic University of Mawlamyine</sub>
@@ -53,7 +53,7 @@
 <!-- COMPUTER SCIENCE -->
 
 <p align="center">
-  <img src="assets/gifs/cat/cat_smashing_keyboard.gif" width="35" alt="cat smashing keyboard gif" />
+  <img src="assets/gifs/cat/cat_smashing_keyboard.gif" width="70" aspect-ratio:1 alt="cat smashing keyboard gif" />
   <img src="https://img.shields.io/badge/COMPUTER_SCIENCE-313244?style=flat-square&labelColor=1e1e2e" alt="Computer Science" />
   <br>
   <sub>University of the People</sub>
@@ -76,7 +76,7 @@
 <!-- ================================================== -->
 
 <p align="left">
-  <img src="assets/gifs/cartoon/absolute_cinema.webp" width="50" alt="absolute cinema" />
+  <img src="assets/gifs/cartoon/absolute_cinema.webp" width="50" aspect-ratio:1 alt="absolute cinema" />
   <img src="https://img.shields.io/badge/MY_GOAL-45475a?style=flat-square&labelColor=1e1e2e" />
 </p>
 
@@ -104,7 +104,7 @@
 <!-- PROGRAMMING LANGUAGE FUNDAMENTALS SECTION -->
 
 <p align="left">
-  <img src="assets/gifs/things/bulb_light.webp" width="35" alt="Light bulb" />
+  <img src="assets/gifs/things/bulb_light.webp" width="50" aspect-ratio:1 alt="Light bulb" />
   <img src="https://img.shields.io/badge/PROGRAMMING_LANGUAGE_FUNDAMENTALS-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
 
@@ -124,7 +124,7 @@
 <!-- MOST USED LANGUAGES IN REPOSITORIES SECTION -->
 
 <p align="center">
-  <img src="assets/gifs/monkey/monkey_computer_smashing.webp" width="50" alt="monkey computer smashing" />
+  <img src="assets/gifs/monkey/monkey_computer_smashing.webp" width="50" aspect-ratio:1 alt="monkey computer smashing" />
   <img src="https://img.shields.io/badge/MOST_USED_LANGUAGES_IN_REPOSITORIES-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
 
@@ -139,7 +139,7 @@
 <!-- OPERATING SYSTEMS SECTION -->
 
 <p align="left">
-  <img src="assets/gifs/penguin/penguin_egg_hat.webp" width="50" alt="penguin egg hat" />
+  <img src="assets/gifs/penguin/penguin_egg_hat.webp" width="50" aspect-ratio:1 alt="penguin egg hat" />
   <img src="https://img.shields.io/badge/OPERATING_SYSTEMS-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
 
@@ -163,7 +163,7 @@
 <!-- ================================================== -->
 
 <p align="center">
-  <img src="assets/gifs/penguin/penguin_graduate.gif" width="50" alt="penguin graduate" />
+  <img src="assets/gifs/penguin/penguin_graduate.gif" width="50" aspect-ratio:1 alt="penguin graduate" />
   <img src="https://img.shields.io/badge/EDUCATION-313244?style=flat-square&labelColor=1e1e2e" alt="Education" />
 </p>
 <p align="center">
@@ -181,7 +181,7 @@
 <!-- CERTIFICATIONS SECTION HEADER -->
 
 <p align="left">
-  <img src="assets/gifs/certificate/certificate.gif" width="50" alt="certificate" />
+  <img src="assets/gifs/certificate/certificate.gif" width="50" aspect-ratio:1 alt="certificate" />
   <img src="https://img.shields.io/badge/CERTIFICATES_AND_STATEMENTS-313244?style=flat-square&labelColor=1e1e2e" alt="Certificates and Statements" />
 </p>
 
@@ -192,7 +192,7 @@
 
 <summary>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://brandslogos.com/wp-content/uploads/images/solidworks-logo.png" width="28" height="28" alt="SOLIDWORKS" />
+  <img src="assets/gifs/logo/solidworks_logo.png" width="50" aspect-ratio:1 alt="SOLIDWORKS" />
   <img src="https://img.shields.io/badge/SOLIDWORKS-45475a?style=flat-square&labelColor=1e1e2e" alt="SOLIDWORKS" />
   <img src="https://img.shields.io/badge/EXAM_BASED-313244?style=flat-square&labelColor=1e1e2e" alt="Exam-Based" />
 </summary>
@@ -335,7 +335,7 @@
 
 <summary>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Open_University_logo.png" height="24" alt="The Open University" />
+  <img src="assets/gifs/logo/open_university_logo.png" width="50" aspect-ratio:1 alt="The Open University" />
   <img src="https://img.shields.io/badge/THE_OPEN_UNIVERSITY-45475a?style=flat-square&labelColor=1e1e2e" alt="The Open University" />
   <img src="https://img.shields.io/badge/COURSE_COMPLETION-313244?style=flat-square&labelColor=1e1e2e" alt="Course Completion" />
   <img src="https://img.shields.io/badge/UNIVERSITY_COURSE-313244?style=flat-square&labelColor=1e1e2e" alt="University Course" />
@@ -468,7 +468,7 @@
 
 <summary>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/cisco" height="24" alt="Cisco" />
+  <img src="assets/gifs/logo/cisco_logo.jpg" width="50" aspect-ratio:1 alt="Cisco" />
   <img src="https://img.shields.io/badge/CISCO_NETWORKING_ACADEMY-45475a?style=flat-square&labelColor=1e1e2e" alt="Cisco Networking Academy" />
   <img src="https://img.shields.io/badge/COURSE_COMPLETION-313244?style=flat-square&labelColor=1e1e2e" alt="Course Completion" />
 </summary>
@@ -514,7 +514,7 @@
 
 <summary>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://design-style-guide.freecodecamp.org/img/fcc_primary_small.svg" height="24" alt="freeCodeCamp" />
+  <img src="assets/gifs/logo/freecodecamp_logo.jpg" width="50" aspect-ratio:1 alt="freeCodeCamp" />
   <img src="https://img.shields.io/badge/FREECODECAMP-45475a?style=flat-square&labelColor=1e1e2e" alt="freeCodeCamp" />
   <img src="https://img.shields.io/badge/COURSE_COMPLETION-313244?style=flat-square&labelColor=1e1e2e" alt="Course Completion" />
 </summary>
