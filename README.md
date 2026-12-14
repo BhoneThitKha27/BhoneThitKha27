@@ -19,9 +19,8 @@
   Hi
   <img src="assets/gifs/greetings/hi.gif" width="100" alt="Waving hand" />
   , I'm Bhone Thit Kha
-  <img src="assets/gifs/food_&_drinks/coffee.gif" width="100" alt="Decorative image" />
+  <img src="assets/gifs/food_&_drinks/coffee.gif" width="100" alt="coffee gif" />
 </h1>
-
 
 
 
@@ -43,6 +42,7 @@
 <!-- MECHANICAL ENGINEERING -->
 
 <p align="center">
+  <img src="assets/gifs/mechanical/cylinder.gif" width="100" alt="cylinder gif" />
   <img src="https://img.shields.io/badge/MECHANICAL_ENGINEERING-313244?style=flat-square&labelColor=1e1e2e" alt="Mechanical Engineering" />
   <br>
   <sub>Polytechnic University of Mawlamyine</sub>
