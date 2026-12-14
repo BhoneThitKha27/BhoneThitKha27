@@ -139,7 +139,7 @@
 <!-- OPERATING SYSTEMS SECTION -->
 
 <p align="left">
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f427/512.gif" width="35" alt="Penguin" />
+  <img src="assets/gifs/penguin/penguin_egg_hat.webp" width="50" alt="penguin egg hat" />
   <img src="https://img.shields.io/badge/OPERATING_SYSTEMS-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
 
