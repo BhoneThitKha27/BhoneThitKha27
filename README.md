@@ -181,7 +181,7 @@
 <!-- CERTIFICATIONS SECTION HEADER -->
 
 <p align="left">
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f393/512.gif" width="30" alt="Graduation cap" />
+  <img src="assets/gifs/certificate/certificate.gif" width="50" alt="Graduation cap" />
   <img src="https://img.shields.io/badge/CERTIFICATES_AND_STATEMENTS-313244?style=flat-square&labelColor=1e1e2e" alt="Certificates and Statements" />
 </p>
 
