@@ -104,7 +104,7 @@
 <!-- PROGRAMMING LANGUAGE FUNDAMENTALS SECTION -->
 
 <p align="left">
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" width="35" alt="Light bulb" />
+  <img src="assets/gifs/things/bulb_light.webp" width="35" alt="Light bulb" />
   <img src="https://img.shields.io/badge/PROGRAMMING_LANGUAGE_FUNDAMENTALS-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
 
