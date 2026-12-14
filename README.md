@@ -76,7 +76,7 @@
 <!-- ================================================== -->
 
 <p align="left">
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="35" alt="Rocket" />
+  <img src="assets/gifs/cartoon/absolute_cinema.webp" width="50" alt="absolute cinema" />
   <img src="https://img.shields.io/badge/MY_GOAL-45475a?style=flat-square&labelColor=1e1e2e" />
 </p>
 
