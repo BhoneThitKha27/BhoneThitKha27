@@ -163,6 +163,7 @@
 <!-- ================================================== -->
 
 <p align="center">
+  <img src="assets/gifs/penguin/penguin_graduate.gif" width="50" alt="penguin graduate" />
   <img src="https://img.shields.io/badge/EDUCATION-313244?style=flat-square&labelColor=1e1e2e" alt="Education" />
 </p>
 <p align="center">
