@@ -386,19 +386,6 @@
 <br />
 
 
-<!-- DIVERSITY AND INCLUSION IN THE WORKPLACE -->
-
-<p align="center">
-  <a href="https://drive.google.com/file/d/1u90lWkVXLbppUgmxQc8_J8ZbWPMtwliv/view">
-    <img src="https://drive.google.com/thumbnail?id=1u90lWkVXLbppUgmxQc8_J8ZbWPMtwliv&sz=w600" width="55%" alt="Diversity and inclusion in the workplace certificate" />
-  </a>
-  <br />
-  <strong>Diversity and inclusion in the workplace</strong>
-  <br />
-  <sub>13 December 2026</sub>
-</p>
-
-
 <!-- ENTREPRENEURSHIP - FROM IDEAS TO REALITY -->
 
 <p align="center">
@@ -410,6 +397,45 @@
   <strong>Entrepreneurship - from ideas to reality</strong>
   <br />
   <sub>30 November 2026</sub>
+</p>
+
+
+<!-- LEADERSHIP AND FOLLOWERSHIP -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1KWR8p0mpuDmK2Akre5ZWZtIf79u-yE1Z/view">
+    <img src="https://drive.google.com/thumbnail?id=1KWR8p0mpuDmK2Akre5ZWZtIf79u-yE1Z&sz=w600" width="55%" alt="Leadership and followership certificate" />
+  </a>
+  <br />
+  <strong>Leadership and followership</strong>
+  <br />
+  <sub>15 December 2026</sub>
+</p>
+
+
+<!-- EXPLORING CAREER MENTORING AND COACHING -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/16HgO9I5l1KH5skSpcHdR6_7fibbxBotW/view">
+    <img src="https://drive.google.com/thumbnail?id=16HgO9I5l1KH5skSpcHdR6_7fibbxBotW&sz=w600" width="55%" alt="Exploring career mentoring and coaching certificate" />
+  </a>
+  <br />
+  <strong>Exploring career mentoring and coaching</strong>
+  <br />
+  <sub>15 December 2026</sub>
+</p>
+
+
+<!-- DIVERSITY AND INCLUSION IN THE WORKPLACE -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1u90lWkVXLbppUgmxQc8_J8ZbWPMtwliv/view">
+    <img src="https://drive.google.com/thumbnail?id=1u90lWkVXLbppUgmxQc8_J8ZbWPMtwliv&sz=w600" width="55%" alt="Diversity and inclusion in the workplace certificate" />
+  </a>
+  <br />
+  <strong>Diversity and inclusion in the workplace</strong>
+  <br />
+  <sub>13 December 2026</sub>
 </p>
 
 
