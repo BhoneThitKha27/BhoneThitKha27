@@ -400,19 +400,6 @@
 </p>
 
 
-<!-- LEADERSHIP AND FOLLOWERSHIP -->
-
-<p align="center">
-  <a href="https://drive.google.com/file/d/1KWR8p0mpuDmK2Akre5ZWZtIf79u-yE1Z/view">
-    <img src="https://drive.google.com/thumbnail?id=1KWR8p0mpuDmK2Akre5ZWZtIf79u-yE1Z&sz=w600" width="55%" alt="Leadership and followership certificate" />
-  </a>
-  <br />
-  <strong>Leadership and followership</strong>
-  <br />
-  <sub>15 December 2026</sub>
-</p>
-
-
 <!-- EXPLORING CAREER MENTORING AND COACHING -->
 
 <p align="center">
@@ -453,6 +440,31 @@
 
 </details>
 
+
+<!-- EDUCATION & DEVELOPMENT -->
+
+<details>
+  
+  <summary>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="https://img.shields.io/badge/EDUCATION%20%26%20DEVELOPMENT-313244?style=flat-square&labelColor=1e1e2e" alt="Education & Development" />
+  </summary>
+
+  <br />
+
+<!-- LEADERSHIP AND FOLLOWERSHIP -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1KWR8p0mpuDmK2Akre5ZWZtIf79u-yE1Z/view">
+    <img src="https://drive.google.com/thumbnail?id=1KWR8p0mpuDmK2Akre5ZWZtIf79u-yE1Z&sz=w600" width="55%" alt="Leadership and followership certificate" />
+  </a>
+  <br />
+  <strong>Leadership and followership</strong>
+  <br />
+  <sub>15 December 2026</sub>
+</p>
+  
+</details>
 
 
 
