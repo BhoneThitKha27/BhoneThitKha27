@@ -389,8 +389,8 @@
 <!-- DIVERSITY AND INCLUSION IN THE WORKPLACE -->
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1MUw1HU3owuZy-19PGTEYl9oExrsKQ9_y/view">
-    <img src="https://drive.google.com/thumbnail?id=1MUw1HU3owuZy-19PGTEYl9oExrsKQ9_y&sz=w600" width="55%" alt="Diversity and inclusion in the workplace certificate" />
+  <a href="https://drive.google.com/file/d/1u90lWkVXLbppUgmxQc8_J8ZbWPMtwliv/view">
+    <img src="https://drive.google.com/thumbnail?id=1u90lWkVXLbppUgmxQc8_J8ZbWPMtwliv&sz=w600" width="55%" alt="Diversity and inclusion in the workplace certificate" />
   </a>
   <br />
   <strong>Diversity and inclusion in the workplace</strong>
