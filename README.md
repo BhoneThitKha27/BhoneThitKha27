@@ -399,6 +399,29 @@
   <sub>30 November 2026</sub>
 </p>
 
+<!-- MSE'S ACADEMY OF MONEY -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1M83aPu-yz9Jn_tSpxmalr-TsGRF3WK-g/view">
+    <img src="https://drive.google.com/thumbnail?id=1M83aPu-yz9Jn_tSpxmalr-TsGRF3WK-g&sz=w600" width="55%" alt="MSE's Academy of Money certificate" />
+  </a>
+  <br />
+  <strong>MSE's Academy of Money</strong>
+  <br />
+  <sub>16 December 2026</sub>
+</p>
+
+<!-- DEVELOPING CAREER RESILIENCE -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1-oMUhv2iBh-HNNdjuimSrc6zZnI9lgtl/view">
+    <img src="https://drive.google.com/thumbnail?id=1-oMUhv2iBh-HNNdjuimSrc6zZnI9lgtl&sz=w600" width="55%" alt="Developing Career Resilience certificate" />
+  </a>
+  <br />
+  <strong>Developing Career Resilience</strong>
+  <br />
+  <sub>16 December 2026</sub>
+</p>
 
 <!-- EXPLORING CAREER MENTORING AND COACHING -->
 
@@ -462,6 +485,18 @@
   <strong>Leadership and followership</strong>
   <br />
   <sub>15 December 2026</sub>
+</p>
+
+<!-- ENGLISH: SKILLS FOR LEARNING -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/NEW_FILE_ID/view">
+    <img src="https://drive.google.com/thumbnail?id=NEW_FILE_ID&sz=w600" width="55%" alt="English: Skills for Learning certificate" />
+  </a>
+  <br />
+  <strong>English: Skills for Learning</strong>
+  <br />
+  <sub>16 December 2026</sub>
 </p>
   
 </details>
