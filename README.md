@@ -356,6 +356,17 @@
 
 <br />
 
+<!-- GAMIFIED INTELLIGENT CYBER APTITUDE AND SKILLS TRAINING (GICAST) -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1EzD5dRMwxaOKCs1JUfmZDQU8hBr_DyYM/view">
+    <img src="https://drive.google.com/thumbnail?id=1EzD5dRMwxaOKCs1JUfmZDQU8hBr_DyYM&sz=w600" width="55%" alt="GICAST certificate" />
+  </a>
+  <br />
+  <strong>Gamified Intelligent Cyber Aptitude and Skills Training (GICAST)</strong>
+  <br />
+  <sub>17 December 2026</sub>
+</p>
 
 <!-- INTRODUCTION TO CYBER SECURITY: STAY SAFE ONLINE -->
 
