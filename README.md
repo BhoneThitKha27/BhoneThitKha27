@@ -490,8 +490,8 @@
 <!-- ENGLISH: SKILLS FOR LEARNING -->
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/NEW_FILE_ID/view">
-    <img src="https://drive.google.com/thumbnail?id=NEW_FILE_ID&sz=w600" width="55%" alt="English: Skills for Learning certificate" />
+  <a href="https://drive.google.com/file/d/1ihpAa9wZ4_Eziyr7lzTtbu1csM9Bxz3e/view">
+    <img src="https://drive.google.com/thumbnail?id=1ihpAa9wZ4_Eziyr7lzTtbu1csM9Bxz3e&sz=w600" width="55%" alt="English: Skills for Learning certificate" />
   </a>
   <br />
   <strong>English: Skills for Learning</strong>
