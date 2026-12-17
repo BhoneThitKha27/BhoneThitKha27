@@ -472,6 +472,18 @@
   <sub>29 November 2026</sub>
 </p>
 
+<!-- MANAGING MY MONEY FOR YOUNG ADULTS -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/17zJaOSEc3EbqLoDQwfIo7luCTYVYFso5/view">
+    <img src="https://drive.google.com/thumbnail?id=17zJaOSEc3EbqLoDQwfIo7luCTYVYFso5&sz=w600" width="55%" alt="Managing My Money for Young Adults certificate" />
+  </a>
+  <br />
+  <strong>Managing My Money for Young Adults</strong>
+  <br />
+  <sub>17 December 2026</sub>
+</p>
+
 </details>
 
 
