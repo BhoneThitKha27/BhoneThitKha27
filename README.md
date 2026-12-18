@@ -380,6 +380,18 @@
   <sub>12 December 2026</sub>
 </p>
 
+<!-- DIGITAL THINKING TOOLS FOR BETTER DECISION MAKING -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/15qt_5BHBLkCvNfZ84oM4m1MvzbxwvPOS/view">
+    <img src="https://drive.google.com/thumbnail?id=15qt_5BHBLkCvNfZ84oM4m1MvzbxwvPOS&sz=w600" width="55%" alt="Digital Thinking Tools for Better Decision Making certificate" />
+  </a>
+  <br />
+  <strong>Digital Thinking Tools for Better Decision Making</strong>
+  <br />
+  <sub>18 December 2026</sub>
+</p>
+
 </details>
 
 
@@ -508,6 +520,18 @@
   <strong>Leadership and followership</strong>
   <br />
   <sub>15 December 2026</sub>
+</p>
+
+<!-- BECOMING AN ETHICAL RESEARCHER -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/18YQWfi0zwNsjwn2PCJJBO_5FlPa4P2bI/view">
+    <img src="https://drive.google.com/thumbnail?id=18YQWfi0zwNsjwn2PCJJBO_5FlPa4P2bI&sz=w600" width="55%" alt="Becoming an Ethical Researcher certificate" />
+  </a>
+  <br />
+  <strong>Becoming an Ethical Researcher</strong>
+  <br />
+  <sub>18 December 2026</sub>
 </p>
 
 <!-- ENGLISH: SKILLS FOR LEARNING -->
