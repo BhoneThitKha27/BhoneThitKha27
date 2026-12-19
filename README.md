@@ -534,6 +534,18 @@
   <sub>18 December 2026</sub>
 </p>
 
+<!-- SUPPORTING ADULT LEARNERS’ POSITIVE MENTAL HEALTH -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1ly1Z2bPxyKxTF0FRg91SylVO5FPOTIa8/view">
+    <img src="https://drive.google.com/thumbnail?id=1ly1Z2bPxyKxTF0FRg91SylVO5FPOTIa8&sz=w600" width="55%" alt="Supporting Adult Learners’ Positive Mental Health certificate" />
+  </a>
+  <br />
+  <strong>Supporting Adult Learners’ Positive Mental Health</strong>
+  <br />
+  <sub>19 December 2026</sub>
+</p>
+
 <!-- ENGLISH: SKILLS FOR LEARNING -->
 
 <p align="center">
