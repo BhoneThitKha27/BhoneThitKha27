@@ -499,6 +499,8 @@
 </details>
 
 
+
+
 <!-- EDUCATION & DEVELOPMENT -->
 
 <details>
@@ -559,6 +561,35 @@
 </p>
   
 </details>
+
+
+
+
+<!-- HEALTH, SPORTS & PSYCHOLOGY -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/HEALTH%2C_SPORTS_%26_PSYCHOLOGY-313244?style=flat-square&labelColor=1e1e2e" alt="Health, Sports & Psychology" />
+</summary>
+
+<br />
+
+<!-- UNDERSTANDING MENTAL CAPACITY -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1tO5AJhXq2dQVx1K2ibxeHwOyTuXG0bx0/view">
+    <img src="https://drive.google.com/thumbnail?id=1tO5AJhXq2dQVx1K2ibxeHwOyTuXG0bx0&sz=w600" width="55%" alt="Understanding Mental Capacity certificate" />
+  </a>
+  <br />
+  <strong>Understanding Mental Capacity</strong>
+  <br />
+  <sub>19 December 2026</sub>
+</p>
+
+</details>
+
 
 
 
