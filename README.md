@@ -524,6 +524,18 @@
   <sub>15 December 2026</sub>
 </p>
 
+<!-- MULTIDISCIPLINARY STUDY: THE VALUE AND BENEFITS -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1df5embEQ3ItwwGYdSKSAxlKuSF7dvoSD/view">
+    <img src="https://drive.google.com/thumbnail?id=1df5embEQ3ItwwGYdSKSAxlKuSF7dvoSD&sz=w600" width="55%" alt="Multidisciplinary Study: The Value and Benefits certificate" />
+  </a>
+  <br />
+  <strong>Multidisciplinary Study: The Value and Benefits</strong>
+  <br />
+  <sub>20 December 2026</sub>
+</p>
+
 <!-- BECOMING AN ETHICAL RESEARCHER -->
 
 <p align="center">
@@ -546,6 +558,18 @@
   <strong>Supporting Adult Learners’ Positive Mental Health</strong>
   <br />
   <sub>19 December 2026</sub>
+</p>
+
+<!-- DEVELOPING READING FOR PLEASURE: ENGAGING YOUNG READERS -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1egG1XuvjpvEpuFKSw3uLYGPSyf1CXDN5/view">
+    <img src="https://drive.google.com/thumbnail?id=1egG1XuvjpvEpuFKSw3uLYGPSyf1CXDN5&sz=w600" width="55%" alt="Developing Reading for Pleasure: Engaging Young Readers certificate" />
+  </a>
+  <br />
+  <strong>Developing Reading for Pleasure: Engaging Young Readers</strong>
+  <br />
+  <sub>20 December 2026</sub>
 </p>
 
 <!-- ENGLISH: SKILLS FOR LEARNING -->
