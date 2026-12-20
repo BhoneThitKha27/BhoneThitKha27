@@ -344,6 +344,15 @@
 
 <br />
 
+<p align="center">
+  I have limited time, so I use AI to help me study and understand courses in a shorter amount of time, usually under two hours.
+  <br />
+  I prefer concise explanations and key concepts rather than going through everything from start to finish.
+  <br />
+  When learning from books, I also use YouTube book summaries to understand the main ideas efficiently.
+</p>
+
+<br />
 
 <!-- DIGITAL & COMPUTING -->
 
