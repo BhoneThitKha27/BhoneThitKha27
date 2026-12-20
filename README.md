@@ -344,7 +344,7 @@
 
 <br />
 
-<p align="center">
+<p align="left">
   I have limited time, so I use AI to help me study and understand courses in a shorter amount of time, usually under two hours.
   <br />
   I prefer concise explanations and key concepts rather than going through everything from start to finish.
