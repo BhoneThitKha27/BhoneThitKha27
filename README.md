@@ -338,7 +338,7 @@
   <img src="assets/gifs/logo/the_open_university_logo.png" width="50" aspect-ratio:1 alt="The Open University" />
   <img src="https://img.shields.io/badge/THE_OPEN_UNIVERSITY-45475a?style=flat-square&labelColor=1e1e2e" alt="The Open University" />
   <img src="https://img.shields.io/badge/COURSE_COMPLETION-313244?style=flat-square&labelColor=1e1e2e" alt="Course Completion" />
-  <img src="https://img.shields.io/badge/UNIVERSITY_COURSE-313244?style=flat-square&labelColor=1e1e2e" alt="University Course" />
+  <img src="https://img.shields.io/badge/University_Provided_Courses-313244?style=flat-square&labelColor=1e1e2e" alt="University Provided Course" />
   <img src="https://img.shields.io/badge/CPD_STANDARDS_OFFICE_ACCREDITED-313244?style=flat-square&labelColor=1e1e2e" alt="CPD Standards Office Accredited" />
 </summary>
 
@@ -351,6 +351,18 @@
   <br />
   When learning from books, I also use YouTube book summaries to understand the main ideas efficiently.
 </p>
+
+<br />
+
+
+<!-- VIA OPENLEARN -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/VIA%20OPENLEARN-313244?style=flat-square&labelColor=1e1e2e" alt="Via OpenLearn" />
+</summary>
 
 <br />
 
@@ -844,7 +856,7 @@
 
 </details>
 
-
+</details>
 
 
 
