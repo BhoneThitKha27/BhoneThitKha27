@@ -401,6 +401,18 @@
   <sub>18 December 2026</sub>
 </p>
 
+<!-- DIGITAL SKILLS: SUCCEEDING IN A DIGITAL WORLD -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1x3O5p-59SwOxM9r-1npSHcbFfrlxYM8F/view">
+    <img src="https://drive.google.com/thumbnail?id=1x3O5p-59SwOxM9r-1npSHcbFfrlxYM8F&sz=w600" width="55%" alt="Digital Skills: Succeeding in a Digital World certificate" />
+  </a>
+  <br />
+  <strong>Digital Skills: Succeeding in a Digital World</strong>
+  <br />
+  <sub>23 December 2026</sub>
+</p>
+
 </details>
 
 
@@ -453,6 +465,30 @@
   <strong>Developing Career Resilience</strong>
   <br />
   <sub>16 December 2026</sub>
+</p>
+
+<!-- EFFECTIVE COMMUNICATION IN THE WORKPLACE -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1aX4N-ojmsUsA5BKFrP-UsqPcAYTR4Xe2/view">
+    <img src="https://drive.google.com/thumbnail?id=1aX4N-ojmsUsA5BKFrP-UsqPcAYTR4Xe2&sz=w600" width="55%" alt="Effective Communication in the Workplace certificate" />
+  </a>
+  <br />
+  <strong>Effective Communication in the Workplace</strong>
+  <br />
+  <sub>24 December 2026</sub>
+</p>
+
+<!-- INTERNSHIPS AND OTHER WORK EXPERIENCES -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1GE4sUDHEC68T6q2SSRjp1HxFTC5tYQUr/view">
+    <img src="https://drive.google.com/thumbnail?id=1GE4sUDHEC68T6q2SSRjp1HxFTC5tYQUr&sz=w600" width="55%" alt="Internships and Other Work Experiences certificate" />
+  </a>
+  <br />
+  <strong>Internships and Other Work Experiences</strong>
+  <br />
+  <sub>24 December 2026</sub>
 </p>
 
 <!-- EXPLORING CAREER MENTORING AND COACHING -->
@@ -557,6 +593,30 @@
   <sub>18 December 2026</sub>
 </p>
 
+<!-- ALL MY OWN WORK: EXPLORING ACADEMIC INTEGRITY -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1QlbUWYwwdWkWpKGuRYDOf4hxGrY1ycFI/view">
+    <img src="https://drive.google.com/thumbnail?id=1QlbUWYwwdWkWpKGuRYDOf4hxGrY1ycFI&sz=w600" width="55%" alt="All My Own Work: Exploring Academic Integrity certificate" />
+  </a>
+  <br />
+  <strong>All My Own Work: Exploring Academic Integrity</strong>
+  <br />
+  <sub>22 December 2026</sub>
+</p>
+
+<!-- SUCCEED IN THE WORKPLACE -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1umw1sYvHJBSXIjm45OdcnRU5vaCqcoka/view">
+    <img src="https://drive.google.com/thumbnail?id=1umw1sYvHJBSXIjm45OdcnRU5vaCqcoka&sz=w600" width="55%" alt="Succeed in the Workplace certificate" />
+  </a>
+  <br />
+  <strong>Succeed in the Workplace</strong>
+  <br />
+  <sub>22 December 2026</sub>
+</p>
+
 <!-- SUPPORTING ADULT LEARNERS’ POSITIVE MENTAL HEALTH -->
 
 <p align="center">
@@ -592,6 +652,18 @@
   <br />
   <sub>16 December 2026</sub>
 </p>
+
+<!-- TAKE YOUR TEACHING ONLINE -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/13U2MefXbA67gK1w00iGl2Bi-4vBndwns/view">
+    <img src="https://drive.google.com/thumbnail?id=13U2MefXbA67gK1w00iGl2Bi-4vBndwns&sz=w600" width="55%" alt="Take Your Teaching Online certificate" />
+  </a>
+  <br />
+  <strong>Take Your Teaching Online</strong>
+  <br />
+  <sub>20 December 2026</sub>
+</p>
   
 </details>
 
@@ -621,6 +693,30 @@
   <sub>19 December 2026</sub>
 </p>
 
+<!-- INTRODUCTION TO ADOLESCENT MENTAL HEALTH -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1LsPER3COTA9gHE0RQ316xJHLeq-VKDLd/view">
+    <img src="https://drive.google.com/thumbnail?id=1LsPER3COTA9gHE0RQ316xJHLeq-VKDLd&sz=w600" width="55%" alt="Introduction to Adolescent Mental Health certificate" />
+  </a>
+  <br />
+  <strong>Introduction to Adolescent Mental Health</strong>
+  <br />
+  <sub>22 December 2026</sub>
+</p>
+
+<!-- THE SCIENCE OF NUTRITION AND HEALTHY EATING -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/13f7BpvnqrK9ICwyPqvR-IQiWD8fvbk35/view">
+    <img src="https://drive.google.com/thumbnail?id=13f7BpvnqrK9ICwyPqvR-IQiWD8fvbk35&sz=w600" width="55%" alt="The Science of Nutrition and Healthy Eating certificate" />
+  </a>
+  <br />
+  <strong>The Science of Nutrition and Healthy Eating</strong>
+  <br />
+  <sub>23 December 2026</sub>
+</p>
+
 </details>
 
 
@@ -637,6 +733,17 @@
 
 <br />
 
+<!-- DESCRIBING LANGUAGE -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1FZ9xiUNxRW4EZDj7h9ZwNuXHm7EdrJic/view">
+    <img src="https://drive.google.com/thumbnail?id=1FZ9xiUNxRW4EZDj7h9ZwNuXHm7EdrJic&sz=w600" width="55%" alt="Describing Language certificate" />
+  </a>
+  <br />
+  <strong>Describing Language</strong>
+  <br />
+  <sub>20 December 2026</sub>
+</p>
 
 <!-- HOW TO LEARN A LANGUAGE -->
 
