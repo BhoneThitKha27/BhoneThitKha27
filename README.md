@@ -354,6 +354,7 @@
 
 <br />
 
+
 <!-- DIGITAL & COMPUTING -->
 
 <details>
@@ -364,6 +365,7 @@
 </summary>
 
 <br />
+
 
 <!-- GAMIFIED INTELLIGENT CYBER APTITUDE AND SKILLS TRAINING (GICAST) -->
 
@@ -377,6 +379,7 @@
   <sub>17 December 2026</sub>
 </p>
 
+
 <!-- INTRODUCTION TO CYBER SECURITY: STAY SAFE ONLINE -->
 
 <p align="center">
@@ -389,6 +392,7 @@
   <sub>12 December 2026</sub>
 </p>
 
+
 <!-- DIGITAL THINKING TOOLS FOR BETTER DECISION MAKING -->
 
 <p align="center">
@@ -400,6 +404,7 @@
   <br />
   <sub>18 December 2026</sub>
 </p>
+
 
 <!-- DIGITAL SKILLS: SUCCEEDING IN A DIGITAL WORLD -->
 
@@ -443,6 +448,7 @@
   <sub>30 November 2026</sub>
 </p>
 
+
 <!-- MSE'S ACADEMY OF MONEY -->
 
 <p align="center">
@@ -454,6 +460,7 @@
   <br />
   <sub>16 December 2026</sub>
 </p>
+
 
 <!-- DEVELOPING CAREER RESILIENCE -->
 
@@ -467,6 +474,7 @@
   <sub>16 December 2026</sub>
 </p>
 
+
 <!-- EFFECTIVE COMMUNICATION IN THE WORKPLACE -->
 
 <p align="center">
@@ -479,6 +487,7 @@
   <sub>24 December 2026</sub>
 </p>
 
+
 <!-- INTERNSHIPS AND OTHER WORK EXPERIENCES -->
 
 <p align="center">
@@ -490,6 +499,7 @@
   <br />
   <sub>24 December 2026</sub>
 </p>
+
 
 <!-- EXPLORING CAREER MENTORING AND COACHING -->
 
@@ -529,6 +539,7 @@
   <sub>29 November 2026</sub>
 </p>
 
+
 <!-- MANAGING MY MONEY FOR YOUNG ADULTS -->
 
 <p align="center">
@@ -539,6 +550,35 @@
   <strong>Managing My Money for Young Adults</strong>
   <br />
   <sub>17 December 2026</sub>
+</p>
+
+</details>
+
+
+
+
+<!-- SCIENCE, MATHS & TECHNOLOGY -->
+
+<details>
+
+  <summary>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="https://img.shields.io/badge/SCIENCE%2C%20MATHS%20%26%20TECHNOLOGY-313244?style=flat-square&labelColor=1e1e2e" alt="Science, Maths & Technology" />
+  </summary>
+
+  <br />
+
+
+<!-- SUCCEED WITH MATHS: PART 1 -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1rpIkltDSHK15Vz5qfW8aehW6y2EN8xqc/view">
+    <img src="https://drive.google.com/thumbnail?id=1rpIkltDSHK15Vz5qfW8aehW6y2EN8xqc&sz=w600" width="55%" alt="Succeed with Maths: Part 1 certificate" />
+  </a>
+  <br />
+  <strong>Succeed with Maths: Part 1</strong>
+  <br />
+  <sub>22 December 2026</sub>
 </p>
 
 </details>
@@ -557,6 +597,7 @@
 
   <br />
 
+
 <!-- LEADERSHIP AND FOLLOWERSHIP -->
 
 <p align="center">
@@ -568,6 +609,7 @@
   <br />
   <sub>15 December 2026</sub>
 </p>
+
 
 <!-- MULTIDISCIPLINARY STUDY: THE VALUE AND BENEFITS -->
 
@@ -581,6 +623,7 @@
   <sub>20 December 2026</sub>
 </p>
 
+
 <!-- BECOMING AN ETHICAL RESEARCHER -->
 
 <p align="center">
@@ -592,6 +635,7 @@
   <br />
   <sub>18 December 2026</sub>
 </p>
+
 
 <!-- ALL MY OWN WORK: EXPLORING ACADEMIC INTEGRITY -->
 
@@ -605,6 +649,7 @@
   <sub>22 December 2026</sub>
 </p>
 
+
 <!-- SUCCEED IN THE WORKPLACE -->
 
 <p align="center">
@@ -616,6 +661,7 @@
   <br />
   <sub>22 December 2026</sub>
 </p>
+
 
 <!-- SUPPORTING ADULT LEARNERS’ POSITIVE MENTAL HEALTH -->
 
@@ -629,6 +675,7 @@
   <sub>19 December 2026</sub>
 </p>
 
+
 <!-- DEVELOPING READING FOR PLEASURE: ENGAGING YOUNG READERS -->
 
 <p align="center">
@@ -641,6 +688,7 @@
   <sub>20 December 2026</sub>
 </p>
 
+
 <!-- ENGLISH: SKILLS FOR LEARNING -->
 
 <p align="center">
@@ -652,6 +700,7 @@
   <br />
   <sub>16 December 2026</sub>
 </p>
+
 
 <!-- TAKE YOUR TEACHING ONLINE -->
 
@@ -681,6 +730,7 @@
 
 <br />
 
+
 <!-- UNDERSTANDING MENTAL CAPACITY -->
 
 <p align="center">
@@ -693,6 +743,7 @@
   <sub>19 December 2026</sub>
 </p>
 
+
 <!-- INTRODUCTION TO ADOLESCENT MENTAL HEALTH -->
 
 <p align="center">
@@ -704,6 +755,7 @@
   <br />
   <sub>22 December 2026</sub>
 </p>
+
 
 <!-- THE SCIENCE OF NUTRITION AND HEALTHY EATING -->
 
@@ -733,6 +785,7 @@
 
   <br />
 
+
 <!-- A FREELANCE CAREER IN THE CREATIVE ARTS -->
 
 <p align="center">
@@ -761,6 +814,7 @@
 
 <br />
 
+
 <!-- DESCRIBING LANGUAGE -->
 
 <p align="center">
@@ -772,6 +826,7 @@
   <br />
   <sub>20 December 2026</sub>
 </p>
+
 
 <!-- HOW TO LEARN A LANGUAGE -->
 
