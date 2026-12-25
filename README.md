@@ -722,6 +722,34 @@
 
 
 
+<!-- HISTORY & THE ARTS -->
+
+<details>
+
+  <summary>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="https://img.shields.io/badge/HISTORY%20%26%20THE%20ARTS-313244?style=flat-square&labelColor=1e1e2e" alt="History & The Arts" />
+  </summary>
+
+  <br />
+
+<!-- A FREELANCE CAREER IN THE CREATIVE ARTS -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1LtP8LPCf0NNnP9LhodwXBLr0RgIZfoZU/view">
+    <img src="https://drive.google.com/thumbnail?id=1LtP8LPCf0NNnP9LhodwXBLr0RgIZfoZU&sz=w600" width="55%" alt="A Freelance Career in the Creative Arts certificate" />
+  </a>
+  <br />
+  <strong>A Freelance Career in the Creative Arts</strong>
+  <br />
+  <sub>22 December 2026</sub>
+</p>
+
+</details>
+
+
+
+
 <!-- LANGUAGES -->
 
 <details>
