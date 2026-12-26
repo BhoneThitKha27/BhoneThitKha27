@@ -194,6 +194,18 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="assets/gifs/logo/solidworks_logo.png" width="50" aspect-ratio:1 alt="SOLIDWORKS" />
   <img src="https://img.shields.io/badge/SOLIDWORKS-45475a?style=flat-square&labelColor=1e1e2e" alt="SOLIDWORKS" />
+</summary>
+
+<br />
+
+
+<!-- SOLIDWORKS -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/SOLIDWORKS-313244?style=flat-square&labelColor=1e1e2e" alt="SOLIDWORKS" />
   <img src="https://img.shields.io/badge/EXAM_BASED-313244?style=flat-square&labelColor=1e1e2e" alt="Exam-Based" />
 </summary>
 
@@ -325,6 +337,7 @@
 
 </details>
 
+</details>
 
 
 
@@ -337,9 +350,6 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="assets/gifs/logo/the_open_university_logo.png" width="50" aspect-ratio:1 alt="The Open University" />
   <img src="https://img.shields.io/badge/THE_OPEN_UNIVERSITY-45475a?style=flat-square&labelColor=1e1e2e" alt="The Open University" />
-  <img src="https://img.shields.io/badge/COURSE_COMPLETION-313244?style=flat-square&labelColor=1e1e2e" alt="Course Completion" />
-  <img src="https://img.shields.io/badge/UNIVERSITY_PROVIDED_COURSES-313244?style=flat-square&labelColor=1e1e2e" alt="University Provided Course" />
-  <img src="https://img.shields.io/badge/CPD_STANDARDS_OFFICE_ACCREDITED-313244?style=flat-square&labelColor=1e1e2e" alt="CPD Standards Office Accredited" />
 </summary>
 
 <br />
@@ -355,14 +365,23 @@
 <br />
 
 
-<!-- VIA OPENLEARN -->
+<!-- OPENLEARN -->
 
 <details>
 
 <summary>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/VIA%20OPENLEARN-313244?style=flat-square&labelColor=1e1e2e" alt="Via OpenLearn" />
+  <img src="https://img.shields.io/badge/OPENLEARN-313244?style=flat-square&labelColor=1e1e2e" alt="OpenLearn" />
+  <img src="https://img.shields.io/badge/UNIVERSITY_PROVIDED_COURSES-313244?style=flat-square&labelColor=1e1e2e" alt="University Provided Course" />
+  <img src="https://img.shields.io/badge/CPDSO_ACCREDITED-313244?style=flat-square&labelColor=1e1e2e" alt="CPD Standards Office Accredited" />
+  <img src="https://img.shields.io/badge/COURSE_COMPLETION-313244?style=flat-square&labelColor=1e1e2e" alt="Course Completion" />
 </summary>
+
+<br />
+
+<p align="left">
+  Accreditation by the CPD Standards Office is available for eligible courses.
+</p>
 
 <br />
 
@@ -860,14 +879,26 @@
 
 
 
-<!-- CISCO NETWORKING ACADEMY CERTIFICATES -->
+<!-- CISCO CERTIFICATES -->
 
 <details>
 
 <summary>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="assets/gifs/logo/cisco_logo.jpg" width="50" aspect-ratio:1 alt="Cisco" />
-  <img src="https://img.shields.io/badge/CISCO_NETWORKING_ACADEMY-45475a?style=flat-square&labelColor=1e1e2e" alt="Cisco Networking Academy" />
+  <img src="https://img.shields.io/badge/CISCO-45475a?style=flat-square&labelColor=1e1e2e" alt="Cisco" />
+</summary>
+
+<br />
+
+
+<!-- CISCO NETWORKING ACADEMY -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/CISCO%20NETWORKING%20ACADEMY-313244?style=flat-square&labelColor=1e1e2e" alt="Cisco Networking Academy" />
   <img src="https://img.shields.io/badge/COURSE_COMPLETION-313244?style=flat-square&labelColor=1e1e2e" alt="Course Completion" />
 </summary>
 
@@ -902,6 +933,7 @@
 
 </details>
 
+</details>
 
 
 
@@ -914,6 +946,18 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="assets/gifs/logo/freecodecamp_logo.jpg" width="50" aspect-ratio:1 alt="freeCodeCamp" />
   <img src="https://img.shields.io/badge/FREECODECAMP-45475a?style=flat-square&labelColor=1e1e2e" alt="freeCodeCamp" />
+</summary>
+
+<br />
+
+
+<!-- FREECODECAMP -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/FREECODECAMP-313244?style=flat-square&labelColor=1e1e2e" alt="freeCodeCamp" />
   <img src="https://img.shields.io/badge/EXAM_BASED-313244?style=flat-square&labelColor=1e1e2e" alt="Exam Based" />
 </summary>
 
@@ -988,6 +1032,7 @@
 
 </details>
 
+</details>
 
 
 
