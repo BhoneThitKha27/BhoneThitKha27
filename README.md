@@ -1074,14 +1074,14 @@
 <br />
 
 
-<!-- SOCIAL ENTREPRENEURSHIP -->
+<!-- STARTING A SMALL BUSINESS -->
 
 <p align="center">
   <a href="https://drive.google.com/file/d/1Y48jV34zjic-UyjZqAWIxTMROFOXApS9/view">
-    <img src="https://drive.google.com/thumbnail?id=1Y48jV34zjic-UyjZqAWIxTMROFOXApS9&sz=w600" width="55%" alt="Social Entrepreneurship certificate" />
+    <img src="https://drive.google.com/thumbnail?id=1Y48jV34zjic-UyjZqAWIxTMROFOXApS9&sz=w600" width="55%" alt="Starting a Small Business certificate" />
   </a>
   <br />
-  <strong>Social Entrepreneurship</strong>
+  <strong>Starting a Small Business</strong>
   <br />
   <sub>26 December 2026</sub>
 </p>
