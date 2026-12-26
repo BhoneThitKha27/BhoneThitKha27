@@ -173,7 +173,6 @@
 
 
 
-
 <!-- ================================================== -->
 <!-- CERTIFICATIONS -->
 <!-- ================================================== -->
@@ -1029,6 +1028,36 @@
 </p>
 
 </details>
+
+</details>
+
+</details>
+
+
+<!-- HP CERTIFICATES -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/gifs/logo/hp_logo.png" width="50" alt="HP" />
+  <img src="https://img.shields.io/badge/HP-45475a?style=flat-square&labelColor=1e1e2e" alt="HP" />
+</summary>
+
+<br />
+
+
+<!-- HP LIFE -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/HP_LIFE-313244?style=flat-square&labelColor=1e1e2e" alt="HP LIFE" />
+  <img src="https://img.shields.io/badge/COURSE_COMPLETION-313244?style=flat-square&labelColor=1e1e2e" alt="Course completion" />
+</summary>
+
+<br />
 
 </details>
 
