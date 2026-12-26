@@ -1062,6 +1062,98 @@
 <br />
 
 
+<!-- ENTREPRENEURSHIP -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/ENTREPRENEURSHIP-313244?style=flat-square&labelColor=1e1e2e" alt="Entrepreneurship" />
+</summary>
+
+<br />
+
+
+<!-- SOCIAL ENTREPRENEURSHIP -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1Y48jV34zjic-UyjZqAWIxTMROFOXApS9/view">
+    <img src="https://drive.google.com/thumbnail?id=1Y48jV34zjic-UyjZqAWIxTMROFOXApS9&sz=w600" width="55%" alt="Social Entrepreneurship certificate" />
+  </a>
+  <br />
+  <strong>Social Entrepreneurship</strong>
+  <br />
+  <sub>26 December 2026</sub>
+</p>
+
+
+<!-- SOCIAL ENTREPRENEURSHIP -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1KfMH7sOqIXiMMftkAOrLWJuM07LAz4Jc/view">
+    <img src="https://drive.google.com/thumbnail?id=1KfMH7sOqIXiMMftkAOrLWJuM07LAz4Jc&sz=w600" width="55%" alt="Social Entrepreneurship certificate" />
+  </a>
+  <br />
+  <strong>Social Entrepreneurship</strong>
+  <br />
+  <sub>26 December 2026</sub>
+</p>
+
+
+<!-- GROWTH ENGINE FOR YOUR BUSINESS -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1DxiOXG8ubKZfwSIjfw444RyCiOEN8LPu/view">
+    <img src="https://drive.google.com/thumbnail?id=1DxiOXG8ubKZfwSIjfw444RyCiOEN8LPu&sz=w600" width="55%" alt="Growth Engine for Your Business certificate" />
+  </a>
+  <br />
+  <strong>Growth Engine for Your Business</strong>
+  <br />
+  <sub>26 December 2026</sub>
+</p>
+
+
+<!-- DESIGN THINKING -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1QQ0VuglAaN82yPr8jt0fevuzdx4zrVd3/view">
+    <img src="https://drive.google.com/thumbnail?id=1QQ0VuglAaN82yPr8jt0fevuzdx4zrVd3&sz=w600" width="55%" alt="Design Thinking certificate" />
+  </a>
+  <br />
+  <strong>Design Thinking</strong>
+  <br />
+  <sub>26 December 2026</sub>
+</p>
+
+
+<!-- CIRCULAR ECONOMY -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1cvNLWSUURTme_42nXNiMxQEX24cAOXwb/view">
+    <img src="https://drive.google.com/thumbnail?id=1cvNLWSUURTme_42nXNiMxQEX24cAOXwb&sz=w600" width="55%" alt="Circular Economy certificate" />
+  </a>
+  <br />
+  <strong>Circular Economy</strong>
+  <br />
+  <sub>26 December 2026</sub>
+</p>
+
+
+<!-- 3D PRINTING -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1bmTJAWZzNY0LMDJq0myYl3tTolWuT-Dg/view">
+    <img src="https://drive.google.com/thumbnail?id=1bmTJAWZzNY0LMDJq0myYl3tTolWuT-Dg&sz=w600" width="55%" alt="3D Printing certificate" />
+  </a>
+  <br />
+  <strong>3D Printing</strong>
+  <br />
+  <sub>26 December 2026</sub>
+</p>
+
+</details>
+
+
 <!-- COMMUNICATION -->
 
 <details>
