@@ -1034,6 +1034,8 @@
 </details>
 
 
+
+
 <!-- HP CERTIFICATES -->
 
 <details>
@@ -1058,6 +1060,72 @@
 </summary>
 
 <br />
+
+
+<!-- COMMUNICATION -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/COMMUNICATION-313244?style=flat-square&labelColor=1e1e2e" alt="Communication" />
+</summary>
+
+<br />
+
+
+<!-- EFFECTIVE PRESENTATIONS -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1rE_NFIxPEdIcez51DAJLomZxnPlHrYTS/view">
+    <img src="https://drive.google.com/thumbnail?id=1rE_NFIxPEdIcez51DAJLomZxnPlHrYTS&sz=w600" width="55%" alt="Effective Presentations certificate" />
+  </a>
+  <br />
+  <strong>Effective Presentations</strong>
+  <br />
+  <sub>25 December 2026</sub>
+</p>
+
+
+<!-- BUSINESS EMAIL -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/14N4TRXNqFqHFY9GlKkAJiOFfSZeeZauR/view">
+    <img src="https://drive.google.com/thumbnail?id=14N4TRXNqFqHFY9GlKkAJiOFfSZeeZauR&sz=w600" width="55%" alt="Business Email certificate" />
+  </a>
+  <br />
+  <strong>Business Email</strong>
+  <br />
+  <sub>25 December 2026</sub>
+</p>
+
+
+<!-- BUSINESS COMMUNICATIONS -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1aRdrmfuA5XgEFi2YqQP2C8F6Q186Z77i/view">
+    <img src="https://drive.google.com/thumbnail?id=1aRdrmfuA5XgEFi2YqQP2C8F6Q186Z77i&sz=w600" width="55%" alt="Business Communications certificate" />
+  </a>
+  <br />
+  <strong>Business Communications</strong>
+  <br />
+  <sub>25 December 2026</sub>
+</p>
+
+
+<!-- DATA STORYTELLING BASICS -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/18k8iQzB12X5UhUNmydsAKu9ya0HFIyrZ/view">
+    <img src="https://drive.google.com/thumbnail?id=18k8iQzB12X5UhUNmydsAKu9ya0HFIyrZ&sz=w600" width="55%" alt="Data Storytelling Basics certificate" />
+  </a>
+  <br />
+  <strong>Data Storytelling Basics</strong>
+  <br />
+  <sub>25 December 2026</sub>
+</p>
+
+</details>
 
 </details>
 
