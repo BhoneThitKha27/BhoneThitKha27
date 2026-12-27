@@ -745,6 +745,7 @@
 
 
 
+
 <!-- ORGANIZATION -->
 
 <details>
@@ -758,6 +759,19 @@
 <br />
 
 
+
+
+<!-- DASSAULT SYSTÈMES -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/gifs/logo/dassault_systèmes_logo.jpeg" width="50" aspect-ratio:1 alt="Dassault Systèmes logo" />
+  <img src="https://img.shields.io/badge/DASSAULT%20SYSTÈMES-313244?style=flat-square&labelColor=1e1e2e" alt="Dassault Systèmes" />
+</summary>
+
+<br />
 
 
 <!-- SOLIDWORKS CERTIFICATES -->
@@ -906,6 +920,8 @@
   <br />
   <sub>24 November 2026</sub>
 </p>
+
+</details>
 
 </details>
 
