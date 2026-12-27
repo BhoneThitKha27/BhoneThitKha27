@@ -43,12 +43,16 @@
 
 <!-- PERSONAL BACKGROUND AND INTERESTS -->
 
+<p align="left">
+  Studying at
+</p>
+
 <!-- MECHANICAL ENGINEERING -->
 
-<p align="center">
+<p align="left">
   <img src="assets/gifs/mechanical/cylinder.gif" width="70" aspect-ratio:1 alt="cylinder gif" />
   <img src="https://img.shields.io/badge/MECHANICAL_ENGINEERING-313244?style=flat-square&labelColor=1e1e2e" alt="Mechanical Engineering" />
-  at Polytechnic University of Mawlamyine
+  <img src="https://img.shields.io/badge/POLYTECHNIC_UNIVERSITY_OF_MAWLAMYINE-313244?style=flat-square&labelColor=1e1e2e" alt="Polytechnic University of Mawlamyine" />
 </p>
 
 
@@ -56,10 +60,10 @@
 
 <!-- COMPUTER SCIENCE -->
 
-<p align="center">
+<p align="left">
   <img src="assets/gifs/cat/cat_smashing_keyboard.gif" width="50" aspect-ratio:1 alt="cat smashing keyboard gif" />
   <img src="https://img.shields.io/badge/COMPUTER_SCIENCE-313244?style=flat-square&labelColor=1e1e2e" alt="Computer Science" />
-  at University of the People
+  <img src="https://img.shields.io/badge/UNIVERSITY_OF_THE_PEOPLE-313244?style=flat-square&labelColor=1e1e2e" alt="University of the People" />
 </p>
 
 <br>
