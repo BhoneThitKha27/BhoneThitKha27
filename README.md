@@ -189,6 +189,20 @@
 
 
 
+<!-- UNIVERSITY -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/UNIVERSITY-313244?style=flat-square&labelColor=1e1e2e" alt="University" />
+</summary>
+
+<br />
+
+
+
+
 <!-- THE OPEN UNIVERSITY CERTIFICATES -->
 
 <details>
@@ -723,6 +737,22 @@
 </details>
 
 </details>
+
+</details>
+
+
+
+
+<!-- ORGANIZATION -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/ORGANIZATION-313244?style=flat-square&labelColor=1e1e2e" alt="Organization" />
+</summary>
+
+<br />
 
 
 
@@ -1276,6 +1306,8 @@
   <br />
   <sub>25 December 2026</sub>
 </p>
+
+</details>
 
 </details>
 
