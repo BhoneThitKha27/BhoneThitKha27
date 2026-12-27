@@ -219,7 +219,7 @@
 <!-- CERTIFICATIONS SECTION HEADER -->
 
 <p align="left">
-  <img src="assets/gifs/certificate/certificate.gif" width="50" aspect-ratio:1 alt="certificate" />
+  <img src="assets/gifs/certificate/certificate.jpeg" width="50" aspect-ratio:1 alt="certificate" />
   <img src="https://img.shields.io/badge/CERTIFICATES_AND_STATEMENTS-313244?style=flat-square&labelColor=1e1e2e" alt="Certificates and Statements" />
 </p>
 
