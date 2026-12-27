@@ -935,6 +935,7 @@
 
 <summary>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/gifs/logo/cisco_netacad_logo.png" width="50" aspect-ratio:1 alt="Cisco Networking Academy logo" />
   <img src="https://img.shields.io/badge/CISCO%20NETWORKING%20ACADEMY-313244?style=flat-square&labelColor=1e1e2e" alt="Cisco Networking Academy" />
   <img src="https://img.shields.io/badge/COURSE_COMPLETION-313244?style=flat-square&labelColor=1e1e2e" alt="Course Completion" />
 </summary>
@@ -1093,6 +1094,7 @@
 
 <summary>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/gifs/logo/hp_life_logo.jpeg" width="50" aspect-ratio:1 alt="HP LIFE logo" />
   <img src="https://img.shields.io/badge/HP_LIFE-313244?style=flat-square&labelColor=1e1e2e" alt="HP LIFE" />
   <img src="https://img.shields.io/badge/COURSE_COMPLETION-313244?style=flat-square&labelColor=1e1e2e" alt="Course completion" />
 </summary>
