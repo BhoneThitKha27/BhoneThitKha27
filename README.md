@@ -25,6 +25,7 @@
 
 
 
+
 <!-- ================================================== -->
 <!-- ABOUT ME -->
 <!-- ================================================== -->
@@ -173,6 +174,7 @@
 
 
 
+
 <!-- ================================================== -->
 <!-- CERTIFICATIONS -->
 <!-- ================================================== -->
@@ -183,160 +185,6 @@
   <img src="assets/gifs/certificate/certificate.gif" width="50" aspect-ratio:1 alt="certificate" />
   <img src="https://img.shields.io/badge/CERTIFICATES_AND_STATEMENTS-313244?style=flat-square&labelColor=1e1e2e" alt="Certificates and Statements" />
 </p>
-
-
-<!-- SOLIDWORKS CERTIFICATES -->
-
-<details>
-
-<summary>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="assets/gifs/logo/solidworks_logo.png" width="50" aspect-ratio:1 alt="SOLIDWORKS" />
-  <img src="https://img.shields.io/badge/SOLIDWORKS-45475a?style=flat-square&labelColor=1e1e2e" alt="SOLIDWORKS" />
-</summary>
-
-<br />
-
-
-<!-- SOLIDWORKS -->
-
-<details>
-
-<summary>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/SOLIDWORKS-313244?style=flat-square&labelColor=1e1e2e" alt="SOLIDWORKS" />
-  <img src="https://img.shields.io/badge/EXAM_BASED-313244?style=flat-square&labelColor=1e1e2e" alt="Exam-Based" />
-</summary>
-
-<br />
-
-
-<!-- MANUFACTURING & SUSTAINABILITY -->
-
-<details>
-
-<summary>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/MANUFACTURING_&_SUSTAINABILITY-313244?style=flat-square&labelColor=1e1e2e" alt="Manufacturing and Sustainability" />
-</summary>
-
-<br />
-
-
-<!-- SOLIDWORKS ADDITIVE MANUFACTURING ASSOCIATE -->
-
- <p align="center">
-  <a href="https://drive.google.com/file/d/11ga5L4b4wwBavLwt0lhBNRsSsFcQT2YY/view">
-    <img src="https://drive.google.com/thumbnail?id=11ga5L4b4wwBavLwt0lhBNRsSsFcQT2YY&sz=w600" width="55%" alt="SOLIDWORKS Additive Manufacturing Associate certificate" />
-  </a>
-  <br />
-  <strong>SOLIDWORKS Additive Manufacturing Associate</strong>
-  <br />
-  <sub>12 November 2026</sub>
-</p>
-
-
-<!-- SOLIDWORKS SUSTAINABILITY ASSOCIATE -->
-
-<p align="center">
-  <a href="https://drive.google.com/file/d/1pxgx2LU1355EjPT7L8K7gRwhIY8OYxHi/view">
-    <img src="https://drive.google.com/thumbnail?id=1pxgx2LU1355EjPT7L8K7gRwhIY8OYxHi&sz=w600" width="55%" alt="SOLIDWORKS Sustainability Associate certificate" />
-  </a>
-  <br />
-  <strong>SOLIDWORKS Sustainability Associate</strong>
-  <br />
-  <sub>16 November 2026</sub>
-</p>
-
-</details>
-
-
-
-
-<!-- 3DEXPERIENCE DESIGN -->
-
-<details>
-
-<summary>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/3DEXPERIENCE_DESIGN-313244?style=flat-square&labelColor=1e1e2e" alt="3DEXPERIENCE Design" />
-</summary>
-
-<br />
-
-
-<!-- SOLIDWORKS xMOLD ASSOCIATE -->
-
-<p align="center">
-  <a href="https://drive.google.com/file/d/19ahH_OHSUAFFquqQkAlIeHHsdXKZaULv/view">
-    <img src="https://drive.google.com/thumbnail?id=19ahH_OHSUAFFquqQkAlIeHHsdXKZaULv&sz=w600" width="55%" alt="SOLIDWORKS xMold Associate certificate" />
-  </a>
-  <br />
-  <strong>SOLIDWORKS xMold Associate</strong>
-  <br />
-  <sub>24 November 2026</sub>
-</p>
-
-
-<!-- SOLIDWORKS xSHAPE ASSOCIATE -->
-
-<p align="center">
-  <a href="https://drive.google.com/file/d/19VQVW6JSLRcQbiUqacQgloAhDaxhIkbF/view">
-    <img src="https://drive.google.com/thumbnail?id=19VQVW6JSLRcQbiUqacQgloAhDaxhIkbF&sz=w600" width="55%" alt="SOLIDWORKS xShape Associate certificate" />
-  </a>
-  <br />
-  <strong>SOLIDWORKS xShape Associate</strong>
-  <br />
-  <sub>24 November 2026</sub>
-</p>
-
-
-<!-- SOLIDWORKS xDESIGN ASSOCIATE -->
-
-<p align="center">
-  <a href="https://drive.google.com/file/d/1k-NMqAqvciYmPnpsGgMh8YpcqSaim0_6/view">
-    <img src="https://drive.google.com/thumbnail?id=1k-NMqAqvciYmPnpsGgMh8YpcqSaim0_6&sz=w600" width="55%" alt="SOLIDWORKS xDesign Associate certificate" />
-  </a>
-  <br />
-  <strong>SOLIDWORKS xDesign Associate</strong>
-  <br />
-  <sub>24 November 2026</sub>
-</p>
-
-</details>
-
-
-
-
-<!-- ELECTRICAL DESIGN -->
-
-<details>
-
-<summary>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/ELECTRICAL_DESIGN-313244?style=flat-square&labelColor=1e1e2e" alt="Electrical Design" />
-</summary>
-
-<br />
-
-
-<!-- SOLIDWORKS ELECTRICAL DESIGN ASSOCIATE -->
-
-<p align="center">
-  <a href="https://drive.google.com/file/d/1v9caAna7FaH9ixpjcPR3CggjLSfqeinf/view">
-    <img src="https://drive.google.com/thumbnail?id=1v9caAna7FaH9ixpjcPR3CggjLSfqeinf&sz=w600" width="55%" alt="SOLIDWORKS Electrical Design Associate certificate" />
-  </a>
-  <br />
-  <strong>SOLIDWORKS Electrical Design Associate</strong>
-  <br />
-  <sub>24 November 2026</sub>
-</p>
-
-</details>
-
-</details>
-
-</details>
 
 
 
@@ -878,6 +726,163 @@
 
 
 
+
+<!-- SOLIDWORKS CERTIFICATES -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/gifs/logo/solidworks_logo.png" width="50" aspect-ratio:1 alt="SOLIDWORKS" />
+  <img src="https://img.shields.io/badge/SOLIDWORKS-45475a?style=flat-square&labelColor=1e1e2e" alt="SOLIDWORKS" />
+</summary>
+
+<br />
+
+
+<!-- SOLIDWORKS -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/SOLIDWORKS-313244?style=flat-square&labelColor=1e1e2e" alt="SOLIDWORKS" />
+  <img src="https://img.shields.io/badge/EXAM_BASED-313244?style=flat-square&labelColor=1e1e2e" alt="Exam-Based" />
+</summary>
+
+<br />
+
+
+<!-- MANUFACTURING & SUSTAINABILITY -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/MANUFACTURING_&_SUSTAINABILITY-313244?style=flat-square&labelColor=1e1e2e" alt="Manufacturing and Sustainability" />
+</summary>
+
+<br />
+
+
+<!-- SOLIDWORKS ADDITIVE MANUFACTURING ASSOCIATE -->
+
+ <p align="center">
+  <a href="https://drive.google.com/file/d/11ga5L4b4wwBavLwt0lhBNRsSsFcQT2YY/view">
+    <img src="https://drive.google.com/thumbnail?id=11ga5L4b4wwBavLwt0lhBNRsSsFcQT2YY&sz=w600" width="55%" alt="SOLIDWORKS Additive Manufacturing Associate certificate" />
+  </a>
+  <br />
+  <strong>SOLIDWORKS Additive Manufacturing Associate</strong>
+  <br />
+  <sub>12 November 2026</sub>
+</p>
+
+
+<!-- SOLIDWORKS SUSTAINABILITY ASSOCIATE -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1pxgx2LU1355EjPT7L8K7gRwhIY8OYxHi/view">
+    <img src="https://drive.google.com/thumbnail?id=1pxgx2LU1355EjPT7L8K7gRwhIY8OYxHi&sz=w600" width="55%" alt="SOLIDWORKS Sustainability Associate certificate" />
+  </a>
+  <br />
+  <strong>SOLIDWORKS Sustainability Associate</strong>
+  <br />
+  <sub>16 November 2026</sub>
+</p>
+
+</details>
+
+
+
+
+<!-- 3DEXPERIENCE DESIGN -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/3DEXPERIENCE_DESIGN-313244?style=flat-square&labelColor=1e1e2e" alt="3DEXPERIENCE Design" />
+</summary>
+
+<br />
+
+
+<!-- SOLIDWORKS xMOLD ASSOCIATE -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/19ahH_OHSUAFFquqQkAlIeHHsdXKZaULv/view">
+    <img src="https://drive.google.com/thumbnail?id=19ahH_OHSUAFFquqQkAlIeHHsdXKZaULv&sz=w600" width="55%" alt="SOLIDWORKS xMold Associate certificate" />
+  </a>
+  <br />
+  <strong>SOLIDWORKS xMold Associate</strong>
+  <br />
+  <sub>24 November 2026</sub>
+</p>
+
+
+<!-- SOLIDWORKS xSHAPE ASSOCIATE -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/19VQVW6JSLRcQbiUqacQgloAhDaxhIkbF/view">
+    <img src="https://drive.google.com/thumbnail?id=19VQVW6JSLRcQbiUqacQgloAhDaxhIkbF&sz=w600" width="55%" alt="SOLIDWORKS xShape Associate certificate" />
+  </a>
+  <br />
+  <strong>SOLIDWORKS xShape Associate</strong>
+  <br />
+  <sub>24 November 2026</sub>
+</p>
+
+
+<!-- SOLIDWORKS xDESIGN ASSOCIATE -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1k-NMqAqvciYmPnpsGgMh8YpcqSaim0_6/view">
+    <img src="https://drive.google.com/thumbnail?id=1k-NMqAqvciYmPnpsGgMh8YpcqSaim0_6&sz=w600" width="55%" alt="SOLIDWORKS xDesign Associate certificate" />
+  </a>
+  <br />
+  <strong>SOLIDWORKS xDesign Associate</strong>
+  <br />
+  <sub>24 November 2026</sub>
+</p>
+
+</details>
+
+
+
+
+<!-- ELECTRICAL DESIGN -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/ELECTRICAL_DESIGN-313244?style=flat-square&labelColor=1e1e2e" alt="Electrical Design" />
+</summary>
+
+<br />
+
+
+<!-- SOLIDWORKS ELECTRICAL DESIGN ASSOCIATE -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1v9caAna7FaH9ixpjcPR3CggjLSfqeinf/view">
+    <img src="https://drive.google.com/thumbnail?id=1v9caAna7FaH9ixpjcPR3CggjLSfqeinf&sz=w600" width="55%" alt="SOLIDWORKS Electrical Design Associate certificate" />
+  </a>
+  <br />
+  <strong>SOLIDWORKS Electrical Design Associate</strong>
+  <br />
+  <sub>24 November 2026</sub>
+</p>
+
+</details>
+
+</details>
+
+</details>
+
+
+
+
 <!-- CISCO CERTIFICATES -->
 
 <details>
@@ -1281,6 +1286,7 @@
 
 
 
+
 ---
 
 <!-- ================================================== -->
@@ -1304,7 +1310,6 @@
 
 
 
-
 ---
 
 <!-- ================================================== -->
@@ -1323,7 +1328,6 @@
     <img src="https://img.shields.io/badge/Visit_My_TryHackMe_Profile-313244?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=1e1e2e&color=313244" alt="TryHackMe Profile" />
   </a>
 </p>
-
 
 
 
