@@ -1154,6 +1154,61 @@
 </details>
 
 
+<!-- PROFESSIONAL DEVELOPMENT -->
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/PROFESSIONAL_DEVELOPMENT-313244?style=flat-square&labelColor=1e1e2e" alt="Professional Development" />
+</summary>
+
+<br />
+
+
+<!-- EFFECTIVE LEADERSHIP -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1kZutj_cZL_WyslbusOtmEmxTdkxoZM_S/view">
+    <img src="https://drive.google.com/thumbnail?id=1kZutj_cZL_WyslbusOtmEmxTdkxoZM_S&sz=w600" width="55%" alt="Effective Leadership certificate" />
+  </a>
+  <br />
+  <strong>Effective Leadership</strong>
+  <br />
+  <sub>27 December 2026</sub>
+</p>
+
+
+<!-- PROFESSIONAL NETWORKING FOR CAREER GROWTH -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1_hPAyEiS46nUQWm3dpRWyzRxTSGGoM3l/view">
+    <img src="https://drive.google.com/thumbnail?id=1_hPAyEiS46nUQWm3dpRWyzRxTSGGoM3l&sz=w600" width="55%" alt="Professional Networking for Career Growth certificate" />
+  </a>
+  <br />
+  <strong>Professional Networking for Career Growth</strong>
+  <br />
+  <sub>27 December 2026</sub>
+</p>
+
+
+<!-- RESUME WRITING AND JOB INTERVIEWING -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1Cr1rqn045ixsLx9K0EGCIxXeo3rXrMOu/view">
+    <img src="https://drive.google.com/thumbnail?id=1Cr1rqn045ixsLx9K0EGCIxXeo3rXrMOu&sz=w600" width="55%" alt="Resume Writing and Job Interviewing certificate" />
+  </a>
+  <br />
+  <strong>Resume Writing and Job Interviewing</strong>
+  <br />
+  <sub>27 December 2026</sub>
+</p>
+
+</details>
+
+
+
+
 <!-- COMMUNICATION -->
 
 <details>
