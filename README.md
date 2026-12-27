@@ -233,7 +233,7 @@
 
 <summary>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="assets/gifs/logo/openlearn_logo.png" width="50" alt="OpenLearn logo" />
+  <img src="assets/gifs/logo/openlearn_logo.png" width="50" aspect-ratio:1 alt="OpenLearn logo" />
   <img src="https://img.shields.io/badge/OPENLEARN-313244?style=flat-square&labelColor=1e1e2e" alt="OpenLearn" />
   <img src="https://img.shields.io/badge/UNIVERSITY_PROVIDED_COURSES-313244?style=flat-square&labelColor=1e1e2e" alt="University Provided Course" />
   <img src="https://img.shields.io/badge/CPDSO_ACCREDITED-313244?style=flat-square&labelColor=1e1e2e" alt="CPD Standards Office Accredited" />
@@ -751,6 +751,7 @@
 
 <summary>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/gifs/cat/sigma_cat.webp" width="50" aspect-ratio:1 alt="sigma cat" />
   <img src="https://img.shields.io/badge/ORGANIZATION-313244?style=flat-square&labelColor=1e1e2e" alt="Organization" />
 </summary>
 
