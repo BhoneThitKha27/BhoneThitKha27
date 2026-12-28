@@ -1022,6 +1022,19 @@
 </p>
 
 
+<!-- EXPLORING LEARNING DISABILITIES: SUPPORTING BELONGING -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1s1qDFrnKGh9PRu-wMe7QHWjnkeRhzzSe/view">
+    <img src="https://drive.google.com/thumbnail?id=1s1qDFrnKGh9PRu-wMe7QHWjnkeRhzzSe&sz=w600" width="55%" alt="Exploring Learning Disabilities: Supporting Belonging certificate" />
+  </a>
+  <br />
+  <strong>Exploring Learning Disabilities: Supporting Belonging</strong>
+  <br />
+  <sub>28 December 2026</sub>
+</p>
+
+
 <!-- THE SCIENCE OF NUTRITION AND HEALTHY EATING -->
 
 <p align="center">
