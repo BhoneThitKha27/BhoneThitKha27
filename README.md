@@ -1619,6 +1619,19 @@
 </p>
 
 
+<!-- SUCCESS MINDSET -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1dBH8PjOiSukJarKirU3MXqzOo7hBWuIC/view">
+    <img src="https://drive.google.com/thumbnail?id=1dBH8PjOiSukJarKirU3MXqzOo7hBWuIC&sz=w600" width="55%" alt="Success Mindset certificate" />
+  </a>
+  <br />
+  <strong>Success Mindset</strong>
+  <br />
+  <sub>28 December 2026</sub>
+</p>
+
+
 <!-- PROFESSIONAL NETWORKING FOR CAREER GROWTH -->
 
 <p align="center">
