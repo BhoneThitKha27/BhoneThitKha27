@@ -370,6 +370,8 @@
   <br />
   <strong>Gamified Intelligent Cyber Aptitude and Skills Training (GICAST)</strong>
   <br />
+  <sub>Supported by the UK Government's National Cyber Security Programme</sub>
+  <br />
   <sub>17 December 2026</sub>
 </p>
 
@@ -382,6 +384,8 @@
   </a>
   <br />
   <strong>Introduction to cyber security: stay safe online</strong>
+  <br />
+  <sub>Supported by the UK Government's National Cyber Security Programme</sub>
   <br />
   <sub>12 December 2026</sub>
 </p>
@@ -396,6 +400,12 @@
   <br />
   <strong>Digital Thinking Tools for Better Decision Making</strong>
   <br />
+  <sub>Support of Dangoor Education, The Educational Arm of The Exilarch's Foundation</sub>
+  <br />
+  <sub>Endorsed by the Society for the Study of Artificial Intelligence and the Simulation of Behaviour<sub>
+  <br />
+  <sub>Supported by the Institute of Coding</sub>
+  <br />
   <sub>18 December 2026</sub>
 </p>
 
@@ -408,6 +418,8 @@
   </a>
   <br />
   <strong>Digital Skills: Succeeding in a Digital World</strong>
+  <br />
+  <sub>Part of the OpenLearn AI Hub: A Collaboration between The Open University and Microsoft</sub>
   <br />
   <sub>23 December 2026</sub>
 </p>
