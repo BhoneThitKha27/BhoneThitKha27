@@ -871,6 +871,8 @@
   <br />
   <strong>A Freelance Career in the Creative Arts</strong>
   <br />
+  <sub>Endorsed by the Creative UK</sub>
+  <br />
   <sub>22 December 2026</sub>
 </p>
 
