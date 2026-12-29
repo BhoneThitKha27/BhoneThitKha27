@@ -1,15 +1,25 @@
 <!-- ================================================== -->
-<!-- HEADER -->
+<!-- PROFILE HEADER -->
 <!-- ================================================== -->
+
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:11111b,15:1e1e2e,35:313244,55:45475a,75:585b70,100:cba6f7&text=BHONE%20THIT%20KHA&fontColor=ffffff&fontSize=55&fontAlignY=38&desc=Still%20becoming%20the%20person%20I%20promised%20myself%20I%27d%20be.&descAlignY=60&descSize=14&descColor=ffffff&animation=twinkling" width="100%" alt="Bhone Thit Kha — Catppuccin Mocha" />
 </p>
 
 
+
+
+
+
+
+
+
+
 <!-- ================================================== -->
 <!-- INTRODUCTION -->
 <!-- ================================================== -->
+
 
 <h1 align="center">
   Hi
@@ -19,16 +29,26 @@
 </h1>
 
 
+
+
+
+
+
+
+
+
 <!-- ================================================== -->
 <!-- ABOUT ME -->
 <!-- ================================================== -->
 
-<!-- ABOUT ME SECTION HEADER -->
+
+<!-- ABOUT ME HEADING -->
 
 <p align="left">
   <img src="assets/gifs/cartoon/spongebob_squarepants_rainbow.gif" width="50" aspect-ratio:1 alt="spongebob squarepants rainbow" />
   <img src="https://img.shields.io/badge/ABOUT_ME-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
+
 
 
 <!-- PERSONAL BACKGROUND AND INTERESTS -->
@@ -37,6 +57,8 @@
   Studying at
 </p>
 
+
+
 <!-- MECHANICAL ENGINEERING -->
 
 <p align="left">
@@ -44,6 +66,7 @@
   <img src="https://img.shields.io/badge/MECHANICAL_ENGINEERING-313244?style=flat-square&labelColor=1e1e2e" alt="Mechanical Engineering" />
   <img src="https://img.shields.io/badge/POLYTECHNIC_UNIVERSITY_OF_MAWLAMYINE-313244?style=flat-square&labelColor=1e1e2e" alt="Polytechnic University of Mawlamyine" />
 </p>
+
 
 
 <!-- COMPUTER SCIENCE -->
@@ -57,6 +80,7 @@
 <br>
 
 
+
 <!-- ETHICAL HACKING INTEREST -->
 
 <p align="center">
@@ -64,6 +88,14 @@
     Exploring Ethical Hacking as a personal interest alongside my academic responsibilities.
   </sub>
 </p>
+
+
+
+
+
+
+
+
 
 
 <!-- ================================================== -->
@@ -74,6 +106,7 @@
   <img src="assets/gifs/cartoon/absolute_cinema.webp" width="50" aspect-ratio:1 alt="absolute cinema" />
   <img src="https://img.shields.io/badge/MY_GOAL-45475a?style=flat-square&labelColor=1e1e2e" />
 </p>
+
 
 
 <!-- PERSONAL ASPIRATION -->
@@ -87,19 +120,27 @@
 </p>
 
 
+
+
+
 ---
+
+
+
 
 
 <!-- ================================================== -->
 <!-- TECHNICAL SKILLS & ENVIRONMENT -->
 <!-- ================================================== -->
 
-<!-- PROGRAMMING LANGUAGE FUNDAMENTALS SECTION -->
+
+<!-- PROGRAMMING LANGUAGE FUNDAMENTALS -->
 
 <p align="left">
   <img src="assets/gifs/things/bulb_light.webp" width="50" aspect-ratio:1 alt="Light bulb" />
   <img src="https://img.shields.io/badge/PROGRAMMING_LANGUAGE_FUNDAMENTALS-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
+
 
 
 <!-- PROGRAMMING LANGUAGES & TECHNOLOGIES -->
@@ -114,12 +155,14 @@
 </p>
 
 
+
 <!-- MOST USED LANGUAGES IN REPOSITORIES SECTION -->
 
 <p align="center">
   <img src="assets/gifs/monkey/monkey_computer_smashing.webp" width="50" aspect-ratio:1 alt="monkey computer smashing" />
   <img src="https://img.shields.io/badge/MOST_USED_LANGUAGES_IN_REPOSITORIES-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
+
 
 
 <!-- GITHUB REPOSITORY LANGUAGE STATISTICS -->
@@ -129,12 +172,14 @@
 </p>
 
 
+
 <!-- OPERATING SYSTEMS SECTION -->
 
 <p align="left">
   <img src="assets/gifs/penguin/penguin_egg_hat.webp" width="50" aspect-ratio:1 alt="penguin egg hat" />
   <img src="https://img.shields.io/badge/OPERATING_SYSTEMS-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
+
 
 
 <!-- OPERATING SYSTEMS USED -->
@@ -146,7 +191,13 @@
 </p>
 
 
+
+
+
 ---
+
+
+
 
 
 <!-- ================================================== -->
@@ -1326,7 +1377,14 @@
 </details>
 
 
+
+
+
 ---
+
+
+
+
 
 <!-- ================================================== -->
 <!-- FOOTER -->
@@ -1338,6 +1396,7 @@
   <img src="https://img.shields.io/badge/always_learning-313244?style=flat-square&labelColor=1e1e2e" />
   <img src="https://img.shields.io/badge/always_exploring-313244?style=flat-square&labelColor=1e1e2e" />
 </p>
+
 
 
 <!-- FINAL TYPING ANIMATION -->
