@@ -816,6 +816,8 @@
   <br />
   <strong>Exploring Learning Disabilities: Supporting Belonging</strong>
   <br />
+  <sub>Endorsed by Learning Disability England</sub>
+  <br />
   <sub>28 December 2026</sub>
 </p>
 
@@ -828,6 +830,8 @@
   </a>
   <br />
   <strong>The Science of Nutrition and Healthy Eating</strong>
+  <br />
+  <sub>Supported by Dangoor Education, The Educational Arm of The Exilarch's Foundation</sub>
   <br />
   <sub>23 December 2026</sub>
 </p>
