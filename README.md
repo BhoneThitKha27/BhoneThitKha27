@@ -472,6 +472,8 @@
   <br />
   <strong>MSE's Academy of Money</strong>
   <br />
+  <sub>Supported by MoneySavingExpert</sub>
+  <br />
   <sub>16 December 2026</sub>
 </p>
 
@@ -563,6 +565,9 @@
   <br />
   <strong>Managing My Money for Young Adults</strong>
   <br />
+  <sub>Funded by the Chartered Accountants’ Livery Company Charity</sub>
+  <br />
+  <sub>Supported by Harrison Centre for Social Mobility</sub>
   <sub>17 December 2026</sub>
 </p>
 
