@@ -402,7 +402,7 @@
   <br />
   <sub>Support of Dangoor Education, The Educational Arm of The Exilarch's Foundation</sub>
   <br />
-  <sub>Endorsed by the Society for the Study of Artificial Intelligence and the Simulation of Behaviour<sub>
+  <sub>Endorsed by the Society for the Study of Artificial Intelligence and the Simulation of Behaviour</sub>
   <br />
   <sub>Supported by the Institute of Coding</sub>
   <br />
@@ -708,6 +708,8 @@
   </a>
   <br />
   <strong>Supporting Adult Learners’ Positive Mental Health</strong>
+  <br/>
+  <sub>Endorsed by the Charlie Waller Trust</sub>
   <br />
   <sub>19 December 2026</sub>
 </p>
@@ -721,6 +723,8 @@
   </a>
   <br />
   <strong>Developing Reading for Pleasure: Engaging Young Readers</strong>
+  <br />
+  <sub>Authored by Dr Lucy Rodriguez Leon, Professor Teresa Cremin, Dr Helen Hendry, and Dr Sarah Jane Mukherjee from The Open University</sub>
   <br />
   <sub>20 December 2026</sub>
 </p>
