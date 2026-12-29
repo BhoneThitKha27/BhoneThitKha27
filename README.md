@@ -568,6 +568,7 @@
   <sub>Funded by the Chartered Accountants’ Livery Company Charity</sub>
   <br />
   <sub>Supported by Harrison Centre for Social Mobility</sub>
+  <br />
   <sub>17 December 2026</sub>
 </p>
 
