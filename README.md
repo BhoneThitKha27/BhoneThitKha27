@@ -1661,6 +1661,122 @@
 
 
 <!-- ================================================== -->
+<!-- MARKETING -->
+<!-- ================================================== -->
+
+
+<details>
+
+<summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/MARKETING-313244?style=flat-square&labelColor=1e1e2e" alt="Marketing" />
+</summary>
+
+<br />
+
+
+<!-- THE ART OF SALES: FUNDAMENTALS OF SELLING -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1Ut6YWRb4AkMjIAdRLvicPz7kzk_X7RUh/view">
+    <img src="https://drive.google.com/thumbnail?id=1Ut6YWRb4AkMjIAdRLvicPz7kzk_X7RUh&sz=w600" width="55%" alt="The Art of Sales: Fundamentals of Selling certificate" />
+  </a>
+  <br />
+  <strong>The Art of Sales: Fundamentals of Selling</strong>
+  <br />
+  <sub>2 January 2027</sub>
+</p>
+
+
+<!-- UNIQUE VALUE PROPOSITION -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1D7x1gsvFxGhSSd3poMoBJdZ9MtPjK4Ai/view">
+    <img src="https://drive.google.com/thumbnail?id=1D7x1gsvFxGhSSd3poMoBJdZ9MtPjK4Ai&sz=w600" width="55%" alt="Unique Value Proposition certificate" />
+  </a>
+  <br />
+  <strong>Unique Value Proposition</strong>
+  <br />
+  <sub>30 December 2026</sub>
+</p>
+
+
+<!-- YOUR TARGET AUDIENCE -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1pGZ080dosRG2d-ZomOdGh5wKiRZ6hjTi/view">
+    <img src="https://drive.google.com/thumbnail?id=1pGZ080dosRG2d-ZomOdGh5wKiRZ6hjTi&sz=w600" width="55%" alt="Your Target Audience certificate" />
+  </a>
+  <br />
+  <strong>Your Target Audience</strong>
+  <br />
+  <sub>1 January 2027</sub>
+</p>
+
+
+<!-- CUSTOMER RELATIONSHIP MANAGEMENT -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1nDl9nBLM1KK63c8zQyLXsHRtN1bJhV3x/view">
+    <img src="https://drive.google.com/thumbnail?id=1nDl9nBLM1KK63c8zQyLXsHRtN1bJhV3x&sz=w600" width="55%" alt="Customer Relationship Management certificate" />
+  </a>
+  <br />
+  <strong>Customer Relationship Management</strong>
+  <br />
+  <sub>1 January 2027</sub>
+</p>
+
+
+<!-- SELLING ONLINE -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/13_qRUf9bMA9x1Or-swo53q71QM7YuIPD/view">
+    <img src="https://drive.google.com/thumbnail?id=13_qRUf9bMA9x1Or-swo53q71QM7YuIPD&sz=w600" width="55%" alt="Selling Online certificate" />
+  </a>
+  <br />
+  <strong>Selling Online</strong>
+  <br />
+  <sub>1 January 2027</sub>
+</p>
+
+
+<!-- SOCIAL MEDIA MARKETING -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1kTA9qo6u43LMyhtEil3nHA8XcPjC8fCj/view">
+    <img src="https://drive.google.com/thumbnail?id=1kTA9qo6u43LMyhtEil3nHA8XcPjC8fCj&sz=w600" width="55%" alt="Social Media Marketing certificate" />
+  </a>
+  <br />
+  <strong>Social Media Marketing</strong>
+  <br />
+  <sub>2 January 2027</sub>
+</p>
+
+
+<!-- EFFECTIVE BUSINESS WEBSITES -->
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1dfriQ2G6XaGkFvIzDKXqZujiARXvZ231/view">
+    <img src="https://drive.google.com/thumbnail?id=1dfriQ2G6XaGkFvIzDKXqZujiARXvZ231&sz=w600" width="55%" alt="Effective Business Websites certificate" />
+  </a>
+  <br />
+  <strong>Effective Business Websites</strong>
+  <br />
+  <sub>1 January 2027</sub>
+</p>
+
+</details>
+
+
+
+
+
+
+
+
+
+
+<!-- ================================================== -->
 <!-- COMMUNICATION -->
 <!-- ================================================== -->
 
