@@ -383,7 +383,7 @@
     <img src="https://drive.google.com/thumbnail?id=1i8yXPV456-MYhHKmTQmM80XIYrXeADpG&sz=w600" width="55%" alt="Introduction to cyber security: stay safe online certificate" />
   </a>
   <br />
-  <strong>Introduction to cyber security: stay safe online</strong>
+  <strong>Introduction to Cyber Security: Stay Safe Online</strong>
   <br />
   <sub>Supported by the UK Government's National Cyber Security Programme</sub>
   <br />
@@ -417,7 +417,7 @@
     <img src="https://drive.google.com/thumbnail?id=1x3O5p-59SwOxM9r-1npSHcbFfrlxYM8F&sz=w600" width="55%" alt="Digital Skills: Succeeding in a Digital World certificate" />
   </a>
   <br />
-  <strong>Digital Skills: Succeeding in a Digital World</strong>
+  <strong>Digital Skills: Succeeding in A Digital World</strong>
   <br />
   <sub>Part of the OpenLearn AI Hub: A Collaboration between The Open University and Microsoft</sub>
   <br />
@@ -457,7 +457,7 @@
     <img src="https://drive.google.com/thumbnail?id=1MUw1HU3owuZy-19PGTEYl9oExrsKQ9_y&sz=w600" width="55%" alt="Entrepreneurship - from ideas to reality certificate" />
   </a>
   <br />
-  <strong>Entrepreneurship - from ideas to reality</strong>
+  <strong>Entrepreneurship - From Ideas to Reality</strong>
   <br />
   <sub>30 November 2026</sub>
 </p>
@@ -498,7 +498,7 @@
     <img src="https://drive.google.com/thumbnail?id=1aX4N-ojmsUsA5BKFrP-UsqPcAYTR4Xe2&sz=w600" width="55%" alt="Effective Communication in the Workplace certificate" />
   </a>
   <br />
-  <strong>Effective Communication in the Workplace</strong>
+  <strong>Effective Communication in The Workplace</strong>
   <br />
   <sub>24 December 2026</sub>
 </p>
@@ -524,7 +524,7 @@
     <img src="https://drive.google.com/thumbnail?id=16HgO9I5l1KH5skSpcHdR6_7fibbxBotW&sz=w600" width="55%" alt="Exploring career mentoring and coaching certificate" />
   </a>
   <br />
-  <strong>Exploring career mentoring and coaching</strong>
+  <strong>Exploring Career Mentoring and Coaching</strong>
   <br />
   <sub>15 December 2026</sub>
 </p>
@@ -537,7 +537,7 @@
     <img src="https://drive.google.com/thumbnail?id=1u90lWkVXLbppUgmxQc8_J8ZbWPMtwliv&sz=w600" width="55%" alt="Diversity and inclusion in the workplace certificate" />
   </a>
   <br />
-  <strong>Diversity and inclusion in the workplace</strong>
+  <strong>Diversity and Inclusion in The Workplace</strong>
   <br />
   <sub>13 December 2026</sub>
 </p>
@@ -550,7 +550,7 @@
     <img src="https://drive.google.com/thumbnail?id=1gSTlMck1t_AMJigQuwNN0ovGGnkjQOMv&sz=w600" width="55%" alt="Working in teams certificate" />
   </a>
   <br />
-  <strong>Working in teams</strong>
+  <strong>Working in Teams</strong>
   <br />
   <sub>29 November 2026</sub>
 </p>
@@ -643,7 +643,7 @@
     <img src="https://drive.google.com/thumbnail?id=1KWR8p0mpuDmK2Akre5ZWZtIf79u-yE1Z&sz=w600" width="55%" alt="Leadership and followership certificate" />
   </a>
   <br />
-  <strong>Leadership and followership</strong>
+  <strong>Leadership and Followership</strong>
   <br />
   <sub>15 December 2026</sub>
 </p>
@@ -695,7 +695,7 @@
     <img src="https://drive.google.com/thumbnail?id=1umw1sYvHJBSXIjm45OdcnRU5vaCqcoka&sz=w600" width="55%" alt="Succeed in the Workplace certificate" />
   </a>
   <br />
-  <strong>Succeed in the Workplace</strong>
+  <strong>Succeed in The Workplace</strong>
   <br />
   <sub>22 December 2026</sub>
 </p>
@@ -870,7 +870,7 @@
     <img src="https://drive.google.com/thumbnail?id=1LtP8LPCf0NNnP9LhodwXBLr0RgIZfoZU&sz=w600" width="55%" alt="A Freelance Career in the Creative Arts certificate" />
   </a>
   <br />
-  <strong>A Freelance Career in the Creative Arts</strong>
+  <strong>A Freelance Career in The Creative Arts</strong>
   <br />
   <sub>Endorsed by the Creative UK</sub>
   <br />
@@ -923,7 +923,7 @@
     <img src="https://drive.google.com/thumbnail?id=1o3_AVTYH-qeRK0zl1XpitcbXSjYBZcZ0&sz=w600" width="55%" alt="How to learn a language certificate" />
   </a>
   <br />
-  <strong>How to learn a language</strong>
+  <strong>How to Learn A Language</strong>
   <br />
   <sub>03 December 2026</sub>
 </p>
